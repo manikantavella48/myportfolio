@@ -198,6 +198,20 @@
     ],
     "certifications": [
         {
+            "id": "cert_atal_ml_genai_2026",
+            "key": "atal_ml_genai_2026",
+            "title": "AICTE ATAL Faculty Development Program on From Machine Learning to Generative AI: Building Skills, Applications and Responsible Adoption",
+            "type": "6-Day AICTE ATAL FDP",
+            "date": "14/12/2026 to 19/12/2026",
+            "academicYear": "2026–2027",
+            "institution": "Amritsar Group of Colleges",
+            "organization": "AICTE Training and Learning (ATAL) Academy, New Delhi",
+            "certId": "ATAL/2026/1795406901",
+            "signatories": "Sandeep Kad (Professor Level, Coordinator, Amritsar Group of Colleges), Dr. Sunil Luthra (Director & Bureau Head, Training and Learning Bureau, AICTE)",
+            "file": "assets/certificates/atal_ml_genai_amritsar_2026.pdf",
+            "fileType": "pdf"
+        },
+        {
             "id": "cert_1796454124411",
             "key": "cert_1796453724986",
             "title": "FEP – Generative AI & Agentic AI",
@@ -303,6 +317,19 @@
             "institution": "NPTEL, IIT Madras",
             "signatories": "Signed by Prof. Andrew Thangaraj, NPTEL Coordinator, IIT Madras. NPTEL-AICTE Faculty Development Programme, funded by the Ministry of Education, Government of India. Roll No: NPTEL26CS146S367700797. Consolidated Score: 58%. Course Duration: 12 Weeks.",
             "file": "assets/certificates/FDP_DS.pdf",
+            "fileType": "pdf"
+        },
+        {
+            "id": "cert_nptel_dsa_2026",
+            "key": "nptel_dsa_2026",
+            "title": "Data Structures and Algorithms Design",
+            "type": "NPTEL Online Certification (SWAYAM – 12 Weeks)",
+            "date": "July–October 2026 (12 Weeks)",
+            "academicYear": "2026–2027",
+            "institution": "Indian Institute of Technology Kanpur (IIT Kanpur) / NPTEL (MoE, Govt. of India)",
+            "certId": "Roll No: NPTEL26CS146S367700797 | Score: 58% | Credits: 4",
+            "signatories": "Prof. B. V. Ratish Kumar (Chairman, Centre for Continuing Education, IIT Kanpur), Prof. Satyaki Roy (NPTEL Coordinator, IIT Kanpur)",
+            "file": "assets/certificates/nptel_dsa_swayam_2026.pdf",
             "fileType": "pdf"
         },
         {
