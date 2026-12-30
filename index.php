@@ -121,7 +121,7 @@ $acadId = $about['academic_identity'] ?? [
                 </div>
                 <p class="role" data-build="Role"><?php echo htmlspecialchars($about['title'] ?? 'Assistant Professor'); ?> · Data Engineering</p>
                 <p class="hero-bio" data-build="Intro">
-                    <?php echo htmlspecialchars($about['tagline'] ?? 'Academician with 8+ years of teaching excellence in Computer Science and Data Engineering.'); ?>
+                    <?php echo htmlspecialchars($about['tagline'] ?? 'Specializing in Machine Learning, Deep Learning, Image Processing, Map-Reduce & Blockchain Data Security.'); ?>
                 </p>
                 <div class="row" data-build="Buttons">
                     <a class="btn" href="#research">Explore Research</a>
@@ -136,7 +136,7 @@ $acadId = $about['academic_identity'] ?? [
                         <span><?php echo htmlspecialchars($about['location'] ?? 'Vizianagaram, India'); ?></span>
                     </div>
                     <h2>Academician, SIH Mentor &amp; Technology Educator</h2>
-                    <p><?php echo htmlspecialchars($about['stats']['experience_years'] ?? 8); ?>+ years teaching Computer Science, Data Engineering &amp; Web Technologies at MVGR(A), with <?php echo count($research); ?>+ publications in Springer &amp; AIP.</p>
+                    <p>Academician with <?php echo htmlspecialchars($about['stats']['experience_years'] ?? 8); ?>+ years of teaching excellence in Computer Science and Data Engineering.</p>
                 </div>
                 <div class="card stat" data-build="Stat">
                     <b data-count="<?php echo htmlspecialchars($about['stats']['experience_years'] ?? 8); ?>" data-end="+"><?php echo htmlspecialchars($about['stats']['experience_years'] ?? 8); ?>+</b>
