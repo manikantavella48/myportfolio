@@ -65,7 +65,7 @@ $acadId = $about['academic_identity'] ?? [
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Theme Stylesheet -->
-    <link rel="stylesheet" href="styles.css?v=3">
+    <link rel="stylesheet" href="styles.css?v=4">
 
     <!-- Inject dynamic JS data for Modals -->
     <script>
@@ -75,10 +75,16 @@ $acadId = $about['academic_identity'] ?? [
 </head>
 <body>
 
+    <div id="intro" aria-hidden="true">
+        <div class="intro-badge">VM</div>
+    </div>
+
+    <svg id="lenses" aria-hidden="true"></svg>
     <canvas id="crew" aria-hidden="true"></canvas>
     <i id="progress" aria-hidden="true"></i>
+    <i id="progress2" aria-hidden="true"></i>
 
-    <!-- Floating Pill Navigation -->
+    <!-- Floating Liquid-Glass Pill Navigation -->
     <nav class="pill-nav" aria-label="Main" data-build="Menu">
         <a href="#home" class="nav-logo" title="<?php echo htmlspecialchars($fullName); ?>">VM</a>
         <div class="nav-items" id="nav-items">
@@ -100,11 +106,11 @@ $acadId = $about['academic_identity'] ?? [
         <!-- Hero Stage -->
         <section id="home">
             <div class="floor" aria-hidden="true"></div>
-            <div class="title" aria-hidden="true" data-build="Title">
-                <span>P</span><span>O</span><span>R</span><span>T</span><span>F</span><span>O</span><span>L</span><span>I</span><span>O</span>
+            <div class="title" aria-hidden="true">
+                <span style="--i:0">P</span><span style="--i:1">O</span><span style="--i:2">R</span><span style="--i:3">T</span><span style="--i:4">F</span><span style="--i:5">O</span><span style="--i:6">L</span><span style="--i:7">I</span><span style="--i:8">O</span>
             </div>
 
-            <div class="figure">
+            <div class="figure on">
                 <img src="assets/images/hero-cutout.png" alt="<?php echo htmlspecialchars($fullName); ?>" class="person">
             </div>
 
@@ -132,16 +138,16 @@ $acadId = $about['academic_identity'] ?? [
                     <h2>Academician, SIH Mentor &amp; Technology Educator</h2>
                     <p><?php echo htmlspecialchars($about['stats']['experience_years'] ?? 8); ?>+ years teaching Computer Science, Data Engineering &amp; Web Technologies at MVGR(A), with <?php echo count($research); ?>+ publications in Springer &amp; AIP.</p>
                 </div>
-                <div class="card stat" data-build="Stat 1">
-                    <b><?php echo htmlspecialchars($about['stats']['experience_years'] ?? 8); ?>+</b>
+                <div class="card stat" data-build="Stat">
+                    <b data-count="<?php echo htmlspecialchars($about['stats']['experience_years'] ?? 8); ?>" data-end="+"><?php echo htmlspecialchars($about['stats']['experience_years'] ?? 8); ?>+</b>
                     Years teaching
                 </div>
-                <div class="card stat" data-build="Stat 2">
-                    <b><?php echo count($research); ?></b>
+                <div class="card stat" data-build="Stat">
+                    <b data-count="<?php echo count($research); ?>"><?php echo count($research); ?></b>
                     Publications
                 </div>
-                <div class="card stat" data-build="Stat 3">
-                    <b><?php echo count($certifications); ?></b>
+                <div class="card stat" data-build="Stat">
+                    <b data-count="<?php echo count($certifications); ?>"><?php echo count($certifications); ?></b>
                     Certifications
                 </div>
             </div>
@@ -163,15 +169,16 @@ $acadId = $about['academic_identity'] ?? [
         <!-- About & Academic Identity -->
         <section id="about" class="pad two">
             <div>
-                <div class="about-photo-wrap" data-build="Portrait">
+                <div class="desk" data-build="Photo">
                     <img src="assets/images/about-workspace.jpg" alt="<?php echo htmlspecialchars($fullName); ?> at desk">
+                    <canvas id="live" aria-hidden="true"></canvas>
                     <div class="about-photo-badge">
                         <span><?php echo htmlspecialchars($about['department'] ?? 'Dept. of Data Engineering'); ?></span>
                         <span>MVGR(A)</span>
                     </div>
                 </div>
 
-                <dl class="bio-dl" data-build="Profile">
+                <dl class="bio-dl" data-build="Details">
                     <dt>Position</dt>
                     <dd><?php echo htmlspecialchars($about['title'] ?? 'Assistant Professor'); ?></dd>
                     <dt>Department</dt>
@@ -186,13 +193,13 @@ $acadId = $about['academic_identity'] ?? [
             </div>
 
             <div>
-                <span class="tag">01 // Who Am I</span>
-                <h2 class="huge" style="margin-bottom:26px;">Academician &amp; <em>Researcher.</em></h2>
-                <p id="story">
+                <span class="tag" data-build="Text">01 // Who Am I</span>
+                <h2 class="huge" data-build="Heading" style="margin-bottom:26px;">Academician &amp; <em>Researcher.</em></h2>
+                <p id="story" data-build="Text">
                     Dedicated educator &amp; researcher in <?php echo htmlspecialchars($about['department'] ?? 'Data Engineering'); ?> at <?php echo htmlspecialchars($about['college'] ?? 'MVGR College of Engineering (Autonomous)'); ?>, mentoring innovators and building intelligent data systems.
                 </p>
 
-                <ul class="about-bullets">
+                <ul class="about-bullets" data-build="Highlights">
                     <?php foreach (($about['who_am_i'] ?? []) as $bullet): ?>
                         <li><i class="fa-solid fa-circle-check"></i><span><?php echo htmlspecialchars($bullet); ?></span></li>
                     <?php endforeach; ?>
@@ -201,14 +208,14 @@ $acadId = $about['academic_identity'] ?? [
                 <div class="identity-block">
                     <span class="tag">Verified Academic Identity</span>
                     <div class="identity-grid">
-                        <div class="card identity-card">
+                        <div class="card identity-card" data-build="ID">
                             <div class="identity-icon"><i class="fa-solid fa-id-badge"></i></div>
                             <div>
                                 <span class="identity-label">Employee ID</span>
                                 <span class="identity-val"><?php echo htmlspecialchars($acadId['employee_id'] ?? '2307030947'); ?></span>
                             </div>
                         </div>
-                        <div class="card identity-card">
+                        <div class="card identity-card" data-build="ID">
                             <div class="identity-icon"><i class="fa-brands fa-orcid"></i></div>
                             <div>
                                 <span class="identity-label">ORCID ID</span>
@@ -217,7 +224,7 @@ $acadId = $about['academic_identity'] ?? [
                                 </a>
                             </div>
                         </div>
-                        <div class="card identity-card">
+                        <div class="card identity-card" data-build="ID">
                             <div class="identity-icon"><i class="fa-solid fa-microscope"></i></div>
                             <div>
                                 <span class="identity-label">Scopus ID</span>
@@ -226,7 +233,7 @@ $acadId = $about['academic_identity'] ?? [
                                 </a>
                             </div>
                         </div>
-                        <div class="card identity-card">
+                        <div class="card identity-card" data-build="ID">
                             <div class="identity-icon"><span class="researcher-r">R</span></div>
                             <div>
                                 <span class="identity-label">Researcher ID</span>
@@ -235,7 +242,7 @@ $acadId = $about['academic_identity'] ?? [
                                 </a>
                             </div>
                         </div>
-                        <div class="card identity-card">
+                        <div class="card identity-card" data-build="ID">
                             <div class="identity-icon"><i class="fa-solid fa-graduation-cap"></i></div>
                             <div>
                                 <span class="identity-label">Google Scholar</span>
@@ -244,7 +251,7 @@ $acadId = $about['academic_identity'] ?? [
                                 </a>
                             </div>
                         </div>
-                        <div class="card identity-card">
+                        <div class="card identity-card" data-build="ID">
                             <div class="identity-icon"><i class="fa-solid fa-building-columns"></i></div>
                             <div>
                                 <span class="identity-label">Vidwan ID</span>
@@ -263,15 +270,15 @@ $acadId = $about['academic_identity'] ?? [
         <section id="achievements" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">02 // New Academic Achievement</span>
-                    <h2 class="huge">Academic <em>Milestones.</em></h2>
+                    <span class="tag" data-build="Text">02 // New Academic Achievement</span>
+                    <h2 class="huge" data-build="Heading">Academic <em>Milestones.</em></h2>
                 </div>
-                <p>Latest doctoral admission and academic advancement milestones.</p>
+                <p data-build="Text">Latest doctoral admission and academic advancement milestones.</p>
             </div>
 
             <div class="cards <?php echo count($achievements) === 1 ? '' : 'two-col'; ?>" style="<?php echo count($achievements) === 1 ? 'grid-template-columns: minmax(0, 1fr);' : ''; ?>">
                 <?php foreach ($achievements as $ach): ?>
-                    <div class="card achievement-card" data-build="Achievement">
+                    <div class="card achievement-card" data-build="Milestone">
                         <?php if (!empty($ach['badge'])): ?>
                             <span class="achievement-badge"><?php echo htmlspecialchars($ach['badge']); ?></span>
                         <?php endif; ?>
@@ -307,15 +314,15 @@ $acadId = $about['academic_identity'] ?? [
         <section id="experience" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">03 // Career Timeline</span>
-                    <h2 class="huge">Professional <em>Logs.</em></h2>
+                    <span class="tag" data-build="Text">03 // Career Timeline</span>
+                    <h2 class="huge" data-build="Heading">Professional <em>Logs.</em></h2>
                 </div>
-                <p>Teaching core computer science, guiding deep learning research, and coordinating national faculty programs.</p>
+                <p data-build="Text">Teaching core computer science, guiding deep learning research, and coordinating national faculty programs.</p>
             </div>
 
             <div class="cards two-col big jobs">
                 <?php foreach ($experience as $idx => $exp): ?>
-                    <div class="card" data-build="Role <?php echo $idx + 1; ?>">
+                    <div class="card" data-build="Role">
                         <div class="exp-meta">
                             <span class="card-index" style="margin:0;">0<?php echo $idx + 1; ?> // <?php echo htmlspecialchars($exp['period']); ?></span>
                             <?php if (!empty($exp['current'])): ?>
@@ -335,15 +342,38 @@ $acadId = $about['academic_identity'] ?? [
             </div>
         </section>
 
-        <!-- Research Publications Section -->
+        <!-- Research Publications Section (Streaks + 3D Orbital Ring + Grid) -->
         <section id="research" class="pad">
+            <div class="streaks" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+
             <div class="head">
                 <div>
-                    <span class="tag">04 // Scholarly Output</span>
-                    <h2 class="huge">Research <em>Work.</em></h2>
+                    <span class="tag" data-build="Text">04 // Scholarly Output</span>
+                    <h2 class="huge" data-build="Heading">Research <em>Work.</em></h2>
                 </div>
-                <p>Peer-reviewed papers published across Springer Nature, AIP Conference Proceedings, and international journals.</p>
+                <p data-build="Text">Peer-reviewed papers published across Springer Nature, AIP Conference Proceedings, and international journals.</p>
             </div>
+
+            <!-- 3D Orbital Publication Showcase -->
+            <div class="ring" id="pub-ring" data-build="Publications">
+                <canvas id="orbit" aria-hidden="true"></canvas>
+                <?php foreach ($research as $index => $pub): ?>
+                    <div class="pc card" onclick="openPaperModal(<?php echo $index; ?>)">
+                        <div class="pub-header" style="margin-bottom:10px;">
+                            <span class="badge-chip"><?php echo htmlspecialchars($pub['venue']); ?></span>
+                            <span class="date-chip"><?php echo htmlspecialchars($pub['year'] ?? $pub['date']); ?></span>
+                        </div>
+                        <h3 class="pub-title" style="font-size:16.5px;"><?php echo htmlspecialchars($pub['title']); ?></h3>
+                        <p style="font-size:13px;"><?php echo htmlspecialchars($pub['authors']); ?></p>
+                        <?php if (!empty($pub['doi'])): ?>
+                            <p class="pub-doi" style="font-size:11.5px;"><i class="fa-solid fa-fingerprint"></i> <?php echo htmlspecialchars($pub['doi']); ?></p>
+                        <?php endif; ?>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+            <p class="pc-hint">Drag or click a paper in orbit to inspect abstract</p>
 
             <div class="toolbar">
                 <div class="search-box">
@@ -394,14 +424,14 @@ $acadId = $about['academic_identity'] ?? [
         <section id="skills" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">05 // Technical Stack</span>
-                    <h2 class="huge">Skills &amp; <em>Tools.</em></h2>
+                    <span class="tag" data-build="Text">05 // Technical Stack</span>
+                    <h2 class="huge" data-build="Heading">Skills &amp; <em>Tools.</em></h2>
                 </div>
-                <p>Core research domains, machine learning frameworks, web technologies, and undergraduate/PG subjects taught.</p>
+                <p data-build="Text">Core research domains, machine learning frameworks, web technologies, and undergraduate/PG subjects taught.</p>
             </div>
 
             <div class="cards two-col big">
-                <div class="card">
+                <div class="card" data-build="Skills">
                     <span class="card-index">01 // Focus Areas</span>
                     <h3>Research Domains</h3>
                     <ul class="tags">
@@ -411,7 +441,7 @@ $acadId = $about['academic_identity'] ?? [
                     </ul>
                 </div>
 
-                <div class="card">
+                <div class="card" data-build="Skills">
                     <span class="card-index">02 // Engineering Stack</span>
                     <h3>Technologies &amp; Tools</h3>
                     <ul class="tags">
@@ -421,7 +451,7 @@ $acadId = $about['academic_identity'] ?? [
                     </ul>
                 </div>
 
-                <div class="card">
+                <div class="card" data-build="Skills">
                     <span class="card-index">03 // Full-Stack &amp; Data</span>
                     <h3>Languages &amp; Web Tech</h3>
                     <ul class="tags">
@@ -444,7 +474,7 @@ $acadId = $about['academic_identity'] ?? [
                     </ul>
                 </div>
 
-                <div class="card">
+                <div class="card" data-build="Skills">
                     <span class="card-index">04 // Pedagogy</span>
                     <h3>Subjects Taught</h3>
                     <div class="subjects-grid">
@@ -477,15 +507,15 @@ $acadId = $about['academic_identity'] ?? [
         <section id="education" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">06 // Qualifications</span>
-                    <h2 class="huge">Academic <em>Profile.</em></h2>
+                    <span class="tag" data-build="Text">06 // Qualifications</span>
+                    <h2 class="huge" data-build="Heading">Academic <em>Profile.</em></h2>
                 </div>
-                <p>Formal degrees and academic foundations in Computer Science and Engineering.</p>
+                <p data-build="Text">Formal degrees and academic foundations in Computer Science and Engineering.</p>
             </div>
 
             <div class="cards big">
                 <?php foreach ($education as $idx => $edu): ?>
-                    <div class="card">
+                    <div class="card" data-build="Degree">
                         <div class="exp-meta">
                             <span class="card-index" style="margin:0;">0<?php echo $idx + 1; ?> // <?php echo htmlspecialchars($edu['year']); ?></span>
                             <span class="badge-chip"><i class="fa-solid <?php echo htmlspecialchars($edu['icon'] ?? 'fa-graduation-cap'); ?>"></i></span>
@@ -502,10 +532,10 @@ $acadId = $about['academic_identity'] ?? [
         <section id="certifications" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">07 // Continuous Learning</span>
-                    <h2 class="huge">Certs &amp; <em>FDPs.</em></h2>
+                    <span class="tag" data-build="Text">07 // Continuous Learning</span>
+                    <h2 class="huge" data-build="Heading">Certs &amp; <em>FDPs.</em></h2>
                 </div>
-                <p>Verified faculty development programs, NPTEL, AICTE ATAL, NVIDIA, and Infosys Springboard credentials.</p>
+                <p data-build="Text">Verified faculty development programs, NPTEL, AICTE ATAL, NVIDIA, and Infosys Springboard credentials.</p>
             </div>
 
             <div class="toolbar">
@@ -555,19 +585,32 @@ $acadId = $about['academic_identity'] ?? [
             </div>
         </section>
 
+        <!-- Tilted Crimson Quote Callout -->
+        <section class="pad two note-row">
+            <div>
+                <h2 class="huge" data-build="Heading">Less hype.<br>More <em>research.</em></h2>
+                <p class="note-sub" data-build="Text">
+                    Rigorous experimentation, transparent benchmarks, and guiding students from fundamentals to real-world AI systems.
+                </p>
+            </div>
+            <blockquote class="quote-card" data-build="Note">
+                "If you didn't benchmark it against real data, you don't know if it works."
+            </blockquote>
+        </section>
+
         <!-- Institutional Roles & Committees -->
         <section id="committees" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">08 // Governance &amp; Mentorship</span>
-                    <h2 class="huge">Institutional <em>Roles.</em></h2>
+                    <span class="tag" data-build="Text">08 // Governance &amp; Mentorship</span>
+                    <h2 class="huge" data-build="Heading">Institutional <em>Roles.</em></h2>
                 </div>
-                <p>National hackathon mentorship and departmental academic governance contributions.</p>
+                <p data-build="Text">National hackathon mentorship and departmental academic governance contributions.</p>
             </div>
 
             <div class="cards big">
                 <?php foreach ($roles as $idx => $role): ?>
-                    <div class="card">
+                    <div class="card" data-build="Role">
                         <div class="exp-meta">
                             <span class="card-index" style="margin:0;"><?php echo htmlspecialchars($role['category'] ?? 'Role'); ?></span>
                             <span class="badge-chip"><?php echo htmlspecialchars($role['period']); ?></span>
@@ -584,10 +627,10 @@ $acadId = $about['academic_identity'] ?? [
         <section id="memberships" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">09 // Societies &amp; Councils</span>
-                    <h2 class="huge">Professional <em>Bodies.</em></h2>
+                    <span class="tag" data-build="Text">09 // Societies &amp; Councils</span>
+                    <h2 class="huge" data-build="Heading">Professional <em>Bodies.</em></h2>
                 </div>
-                <p>Active national and international technical society memberships.</p>
+                <p data-build="Text">Active national and international technical society memberships.</p>
             </div>
 
             <div class="toolbar">
@@ -620,6 +663,88 @@ $acadId = $about['academic_identity'] ?? [
             </div>
         </section>
 
+        <!-- S-Wave Academic & Career Journey Roadmap -->
+        <section id="journey" class="pad">
+            <div class="head">
+                <div>
+                    <span class="tag" data-build="Text">Timeline // Journey</span>
+                    <h2 class="huge" data-build="Heading">My <em>Journey.</em></h2>
+                </div>
+                <p data-build="Text">From foundational computing degrees to faculty leadership, research publications, and doctoral scholarship.</p>
+            </div>
+
+            <div class="road">
+                <canvas id="path" aria-hidden="true"></canvas>
+                <ul>
+                    <li data-build="Milestone">
+                        <i></i>
+                        <div class="card">
+                            <b>2014–2017</b>
+                            <h3>B.Tech IT &amp; M.Tech CSE</h3>
+                            <p>Completed B.Tech in IT (2014) and M.Tech in CSE (2017) under JNTUK, publishing first cloud auditing research.</p>
+                        </div>
+                    </li>
+                    <li data-build="Milestone">
+                        <i></i>
+                        <div class="card">
+                            <b>2018–2023</b>
+                            <h3>Raghu Institute of Technology</h3>
+                            <p>Assistant Professor in CSE for 5 years; taught core systems, mentored projects, and published blockchain &amp; WSN research.</p>
+                        </div>
+                    </li>
+                    <li data-build="Milestone">
+                        <i></i>
+                        <div class="card">
+                            <b>2023–2025</b>
+                            <h3>MVGR(A) &amp; SIH Mentor</h3>
+                            <p>Joined Department of Data Engineering at MVGR(A); mentored Smart India Hackathon teams and published in Springer &amp; AIP.</p>
+                        </div>
+                    </li>
+                    <li data-build="Milestone">
+                        <i></i>
+                        <div class="card">
+                            <b>2026–27</b>
+                            <h3>Ph.D. Scholar · GMRIT</h3>
+                            <p>Admitted as Part-Time Ph.D. Scholar in CSE (School of Advanced Computing) alongside 31+ AI, Quantum ML &amp; GenAI credentials.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Connect Circular Halo Orbs Section -->
+        <section id="connect" class="pad">
+            <div class="head">
+                <div>
+                    <span class="tag" data-build="Text">Profiles</span>
+                    <h2 class="huge" data-build="Heading">Find Me <em>Here.</em></h2>
+                </div>
+            </div>
+
+            <div class="connect-orbs">
+                <a href="<?php echo htmlspecialchars($contact['google_scholar'] ?? '#'); ?>" target="_blank" rel="noopener noreferrer" class="connect-orb" data-build="Scholar">
+                    <div class="round scholar"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <strong>Google Scholar</strong>
+                    <span>Citations &amp; Papers</span>
+                </a>
+                <a href="<?php echo htmlspecialchars($contact['researchgate'] ?? '#'); ?>" target="_blank" rel="noopener noreferrer" class="connect-orb" data-build="WoS">
+                    <div class="round wos"><i class="fa-solid fa-flask"></i></div>
+                    <strong>Web of Science</strong>
+                    <span>Researcher Profile</span>
+                </a>
+                <a href="<?php echo htmlspecialchars($contact['linkedin'] ?? '#'); ?>" target="_blank" rel="noopener noreferrer" class="connect-orb" data-build="LinkedIn">
+                    <div class="round linkedin"><i class="fa-brands fa-linkedin-in"></i></div>
+                    <strong>LinkedIn</strong>
+                    <span>Academic Network</span>
+                </a>
+                <a href="<?php echo htmlspecialchars($contact['github'] ?? '#'); ?>" target="_blank" rel="noopener noreferrer" class="connect-orb" data-build="GitHub">
+                    <div class="round github"><i class="fa-brands fa-github"></i></div>
+                    <strong>GitHub</strong>
+                    <span>Projects &amp; Code</span>
+                </a>
+            </div>
+        </section>
+
         <!-- Ticker Strip -->
         <section class="strip" aria-hidden="true">
             <div class="marquee">
@@ -636,17 +761,17 @@ $acadId = $about['academic_identity'] ?? [
             </div>
         </section>
 
-        <!-- Contact Section -->
+        <!-- Contact Section + 90-Cursor Fibonacci Team Vortex -->
         <section id="contact" class="pad two">
             <div>
-                <span class="tag">10 // Connect</span>
-                <h2 class="huge" style="margin-bottom:20px;">Get In <em>Touch.</em></h2>
-                <p style="color:var(--soft); font-size:17px;">
+                <span class="tag" data-build="Text">10 // Connect</span>
+                <h2 class="huge" data-build="Heading" style="margin-bottom:20px;">Let's Build <em>Together.</em></h2>
+                <p data-build="Text" style="color:var(--soft); font-size:17px;">
                     Open to academic inquiries, collaborative research in AI &amp; Data Engineering, workshops, and student mentorship.
                 </p>
 
                 <div class="contact-list">
-                    <div class="card contact-item">
+                    <div class="card contact-item" data-build="Card">
                         <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
                         <div>
                             <span class="c-label">Email</span>
@@ -654,7 +779,7 @@ $acadId = $about['academic_identity'] ?? [
                         </div>
                     </div>
 
-                    <div class="card contact-item">
+                    <div class="card contact-item" data-build="Card">
                         <div class="c-icon"><i class="fa-brands fa-whatsapp"></i></div>
                         <div>
                             <span class="c-label">Phone / WhatsApp</span>
@@ -664,7 +789,7 @@ $acadId = $about['academic_identity'] ?? [
                         </div>
                     </div>
 
-                    <div class="card contact-item">
+                    <div class="card contact-item" data-build="Card">
                         <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
                         <div>
                             <span class="c-label">Campus Address</span>
@@ -673,37 +798,35 @@ $acadId = $about['academic_identity'] ?? [
                     </div>
                 </div>
 
-                <div class="orbs">
-                    <a href="<?php echo htmlspecialchars($contact['google_scholar'] ?? '#'); ?>" target="_blank" rel="noopener noreferrer" class="orb"><i class="fa-solid fa-graduation-cap"></i> Scholar</a>
-                    <a href="<?php echo htmlspecialchars($contact['researchgate'] ?? '#'); ?>" target="_blank" rel="noopener noreferrer" class="orb"><i class="fa-solid fa-flask"></i> Web of Science</a>
-                    <a href="<?php echo htmlspecialchars($contact['linkedin'] ?? '#'); ?>" target="_blank" rel="noopener noreferrer" class="orb"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-                    <a href="<?php echo htmlspecialchars($contact['github'] ?? '#'); ?>" target="_blank" rel="noopener noreferrer" class="orb"><i class="fa-brands fa-github"></i> GitHub</a>
+                <div class="card contact-form-card" data-build="Form">
+                    <span class="card-index">Visiting? Send a direct message</span>
+                    <form id="contact-form" class="form-grid" onsubmit="handleContactSubmit(event)">
+                        <div class="form-group">
+                            <label for="form-name">Full Name *</label>
+                            <input type="text" id="form-name" required placeholder="Dr. / Mr. / Ms. Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Email Address *</label>
+                            <input type="email" id="form-email" required placeholder="your.email@institution.edu">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" placeholder="Research Collaboration / Query">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message *</label>
+                            <textarea id="form-message" rows="4" required placeholder="Write your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
                 </div>
             </div>
 
-            <div class="card contact-form-card" data-build="Message">
-                <span class="card-index">Send a direct message</span>
-                <form id="contact-form" class="form-grid" onsubmit="handleContactSubmit(event)">
-                    <div class="form-group">
-                        <label for="form-name">Full Name *</label>
-                        <input type="text" id="form-name" required placeholder="Dr. / Mr. / Ms. Name">
-                    </div>
-                    <div class="form-group">
-                        <label for="form-email">Email Address *</label>
-                        <input type="email" id="form-email" required placeholder="your.email@institution.edu">
-                    </div>
-                    <div class="form-group">
-                        <label for="form-subject">Subject</label>
-                        <input type="text" id="form-subject" placeholder="Research Collaboration / Query">
-                    </div>
-                    <div class="form-group">
-                        <label for="form-message">Message *</label>
-                        <textarea id="form-message" rows="5" required placeholder="Write your message here..."></textarea>
-                    </div>
-                    <button type="submit" class="btn">
-                        <i class="fa-solid fa-paper-plane"></i> Send Message
-                    </button>
-                </form>
+            <div class="team">
+                <canvas id="team" aria-hidden="true"></canvas>
+                <p>The whole team is already here</p>
             </div>
         </section>
     </main>
@@ -726,11 +849,18 @@ $acadId = $about['academic_identity'] ?? [
         </div>
     </div>
 
-    <!-- Footer -->
+    <!-- Footer with Animated SVG Stroke Trace -->
     <footer class="site-footer">
-        <div class="footer-mega" aria-hidden="true"><?php echo htmlspecialchars($fullName); ?></div>
+        <strong class="footer-trace" aria-hidden="true">
+            <svg viewBox="0 0 860 112" preserveAspectRatio="xMidYMid meet">
+                <text x="430" y="92" text-anchor="middle"><?php echo htmlspecialchars(strtoupper($fullName)); ?></text>
+                <text class="run" x="430" y="92" text-anchor="middle"><?php echo htmlspecialchars(strtoupper($fullName)); ?></text>
+                <text class="run2" x="430" y="92" text-anchor="middle"><?php echo htmlspecialchars(strtoupper($fullName)); ?></text>
+            </svg>
+        </strong>
         <div class="footer-bar">
-            <span>&copy; <span id="current-year"><?php echo date('Y'); ?></span> <?php echo htmlspecialchars($fullName); ?> · Vizianagaram, <span id="live-ist-time">--:--:-- IST</span></span>
+            <span>&copy; <span id="current-year"><?php echo date('Y'); ?></span> <?php echo htmlspecialchars($fullName); ?></span>
+            <span>Vizianagaram, <span id="live-ist-time">--:--:-- IST</span></span>
             <a href="#home" class="btn line" style="min-height:40px; padding:0 18px; font-size:13px;">
                 <i class="fa-solid fa-arrow-up"></i> Back to top
             </a>
@@ -767,6 +897,6 @@ $acadId = $about['academic_identity'] ?? [
             }
         }
     </script>
-    <script src="script.js?v=2"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>
