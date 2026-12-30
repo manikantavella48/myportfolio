@@ -64,7 +64,7 @@ $acadId = $about['academic_identity'] ?? [
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Theme Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
 
     <!-- Inject dynamic JS data for Modals -->
     <script>
@@ -720,6 +720,6 @@ $acadId = $about['academic_identity'] ?? [
             }
         }
     </script>
-    <script src="script.js"></script>
+    <script src="script.js?v=2"></script>
 </body>
 </html>
