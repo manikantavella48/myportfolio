@@ -307,7 +307,7 @@ $acadId = $about['academic_identity'] ?? [
         <section id="experience" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">02 // Career Timeline</span>
+                    <span class="tag">03 // Career Timeline</span>
                     <h2 class="huge">Professional <em>Logs.</em></h2>
                 </div>
                 <p>Teaching core computer science, guiding deep learning research, and coordinating national faculty programs.</p>
@@ -339,7 +339,7 @@ $acadId = $about['academic_identity'] ?? [
         <section id="research" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">03 // Scholarly Output</span>
+                    <span class="tag">04 // Scholarly Output</span>
                     <h2 class="huge">Research <em>Work.</em></h2>
                 </div>
                 <p>Peer-reviewed papers published across Springer Nature, AIP Conference Proceedings, and international journals.</p>
@@ -394,7 +394,7 @@ $acadId = $about['academic_identity'] ?? [
         <section id="skills" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">04 // Technical Stack</span>
+                    <span class="tag">05 // Technical Stack</span>
                     <h2 class="huge">Skills &amp; <em>Tools.</em></h2>
                 </div>
                 <p>Core research domains, machine learning frameworks, web technologies, and undergraduate/PG subjects taught.</p>
@@ -477,7 +477,7 @@ $acadId = $about['academic_identity'] ?? [
         <section id="education" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">05 // Qualifications</span>
+                    <span class="tag">06 // Qualifications</span>
                     <h2 class="huge">Academic <em>Profile.</em></h2>
                 </div>
                 <p>Formal degrees and academic foundations in Computer Science and Engineering.</p>
@@ -502,7 +502,7 @@ $acadId = $about['academic_identity'] ?? [
         <section id="certifications" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">06 // Continuous Learning</span>
+                    <span class="tag">07 // Continuous Learning</span>
                     <h2 class="huge">Certs &amp; <em>FDPs.</em></h2>
                 </div>
                 <p>Verified faculty development programs, NPTEL, AICTE ATAL, NVIDIA, and Infosys Springboard credentials.</p>
@@ -559,7 +559,7 @@ $acadId = $about['academic_identity'] ?? [
         <section id="committees" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">07 // Governance &amp; Mentorship</span>
+                    <span class="tag">08 // Governance &amp; Mentorship</span>
                     <h2 class="huge">Institutional <em>Roles.</em></h2>
                 </div>
                 <p>National hackathon mentorship and departmental academic governance contributions.</p>
@@ -584,7 +584,7 @@ $acadId = $about['academic_identity'] ?? [
         <section id="memberships" class="pad">
             <div class="head">
                 <div>
-                    <span class="tag">08 // Societies &amp; Councils</span>
+                    <span class="tag">09 // Societies &amp; Councils</span>
                     <h2 class="huge">Professional <em>Bodies.</em></h2>
                 </div>
                 <p>Active national and international technical society memberships.</p>
@@ -639,7 +639,7 @@ $acadId = $about['academic_identity'] ?? [
         <!-- Contact Section -->
         <section id="contact" class="pad two">
             <div>
-                <span class="tag">09 // Connect</span>
+                <span class="tag">10 // Connect</span>
                 <h2 class="huge" style="margin-bottom:20px;">Get In <em>Touch.</em></h2>
                 <p style="color:var(--soft); font-size:17px;">
                     Open to academic inquiries, collaborative research in AI &amp; Data Engineering, workshops, and student mentorship.
