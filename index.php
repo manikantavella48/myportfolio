@@ -65,7 +65,7 @@ $acadId = $about['academic_identity'] ?? [
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Theme Stylesheet -->
-    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="stylesheet" href="styles.css?v=5">
 
     <!-- Inject dynamic JS data for Modals -->
     <script>
@@ -85,7 +85,7 @@ $acadId = $about['academic_identity'] ?? [
     <i id="progress2" aria-hidden="true"></i>
 
     <!-- Floating Liquid-Glass Pill Navigation -->
-    <nav class="pill-nav" aria-label="Main" data-build="Menu">
+    <nav class="pill-nav" aria-label="Main">
         <a href="#home" class="nav-logo" title="<?php echo htmlspecialchars($fullName); ?>">VM</a>
         <div class="nav-items" id="nav-items">
             <a href="#home" class="nav-link on">Home</a>

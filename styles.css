@@ -407,7 +407,7 @@ nav.pill-nav {
     position: fixed;
     top: 10px;
     left: 50%;
-    transform: translateX(-50%);
+    translate: -50% 0;
     z-index: 70;
     display: flex;
     align-items: center;
@@ -1288,7 +1288,7 @@ blockquote.quote-card {
     border-radius: 22px;
     font-size: clamp(26px, 3.2vw, 44px);
     line-height: 1.06;
-    transform: rotate(1.5deg);
+    rotate: 1.5deg;
     box-shadow: 0 24px 60px rgba(255, 42, 35, 0.35);
 }
 
