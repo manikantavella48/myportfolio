@@ -1,20 +1,16 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vella Manikanta | Assistant Professor & Academic Portfolio</title>
-    <meta name="description" content="Academic Portfolio & Resume of Vella Manikanta, Assistant Professor in Department of Data Engineering at MVGR College of Engineering. Researcher in Machine Learning, Web Technologies & Data Systems.">
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    
+    <title>Vella Manikanta | Assistant Professor &amp; Data Engineering Researcher</title>
+    <meta name="description" content="Academic Portfolio of Vella Manikanta, Assistant Professor in Department of Data Engineering at MVGR College of Engineering (Autonomous).">
+    <meta name="theme-color" content="#0a0506">
+
     <!-- Font Awesome 6 Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Custom CSS (Original Styling) -->
+
+    <!-- Theme Stylesheet -->
     <link rel="stylesheet" href="styles.css">
 
     <!-- Inject dynamic JS data for Modals -->
@@ -25,257 +21,205 @@
 </head>
 <body>
 
-    <!-- Header / Navbar -->
-    <header class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-brand">
-                <span class="brand-prefix">&gt;</span> VM<span class="cursor-blink">.DEV</span>
-            </a>
-            
-            <nav class="nav-links" id="nav-links">
-                <a href="#about" class="nav-item"><span class="nav-slash">/</span>ABOUT</a>
-                <a href="#experience" class="nav-item"><span class="nav-slash">/</span>EXPERIENCE</a>
-                <a href="#skills" class="nav-item"><span class="nav-slash">/</span>SKILLS</a>
-                <a href="#research" class="nav-item"><span class="nav-slash">/</span>RESEARCH</a>
-                <a href="#education" class="nav-item"><span class="nav-slash">/</span>EDUCATION</a>
-                <a href="#certifications" class="nav-item"><span class="nav-slash">/</span>CERTS</a>
-                <a href="#committees" class="nav-item"><span class="nav-slash">/</span>ROLES</a>
-                <a href="#memberships" class="nav-item"><span class="nav-slash">/</span>MEMBERSHIPS</a>
-                <a href="#contact" class="nav-item"><span class="nav-slash">/</span>CONTACT</a>
-                <!--<a href="admin/login.php" target="_blank" class="nav-item" style="color:var(--accent-cyan); font-weight:700;"><span class="nav-slash">/</span>ADMIN</a>-->
-            </nav>
+    <canvas id="crew" aria-hidden="true"></canvas>
+    <i id="progress" aria-hidden="true"></i>
 
-            <div class="nav-actions">
-                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
-                    <i class="fa-solid fa-bars"></i>
-                </button>
-            </div>
+    <!-- Floating Pill Navigation -->
+    <nav class="pill-nav" aria-label="Main" data-build="Menu">
+        <a href="#home" class="nav-logo" title="Vella Manikanta">VM</a>
+        <div class="nav-items" id="nav-items">
+            <a href="#home" class="nav-link on">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#research" class="nav-link">Research</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#certifications" class="nav-link">Certs</a>
+            <a href="#contact" class="nav-link">Contact</a>
         </div>
-    </header>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </nav>
 
-    <!-- Main Content -->
     <main>
-        <!-- Hero Section -->
-        <section class="hero-section" id="hero">
-            <div class="hero-bg-grid"></div>
-            <div class="container hero-container">
-                <div class="hero-content">
-                    <div class="status-badge">
-                        <span class="pulse-dot"></span>
-                        <span class="badge-text">FACULTY & RESEARCHER · MVGR COLLEGE OF ENGINEERING (AUTONOMOUS)</span>
-                    </div>
+        <!-- Hero Stage -->
+        <section id="home">
+            <div class="floor" aria-hidden="true"></div>
+            <div class="title" aria-hidden="true" data-build="Title">
+                <span>P</span><span>O</span><span>R</span><span>T</span><span>F</span><span>O</span><span>L</span><span>I</span><span>O</span>
+            </div>
 
-                                        <h1 class="hero-title">
-                        Vella <span class="highlight-text">Manikanta</span>
-                    </h1>
+            <div class="figure">
+                <img src="assets/images/hero-cutout.png" alt="Vella Manikanta" class="person">
+            </div>
 
-                    <p class="hero-subtitle">
-                        Assistant Professor (Department of Data Engineering)
-                    </p>
-
-                    <p class="hero-description">
-                        Specializing in Machine Learning, Deep Learning, Image Processing, Map-Reduce &amp; Blockchain Data Security.                    </p>
-
-                    <div class="hero-tags">
-                                                    <span class="tech-tag"><i class="fa-solid fa-code"></i> Python</span>
-                                                    <span class="tech-tag"><i class="fa-solid fa-code"></i> Java</span>
-                                                    <span class="tech-tag"><i class="fa-solid fa-code"></i> C/C++</span>
-                                                    <span class="tech-tag"><i class="fa-solid fa-code"></i> TensorFlow</span>
-                                                    <span class="tech-tag"><i class="fa-solid fa-code"></i> OpenCV</span>
-                                                    <span class="tech-tag"><i class="fa-solid fa-code"></i> Power BI</span>
-                                            </div>
-
-                    <div class="hero-actions">
-                        <a href="#research" class="btn btn-primary">
-                            <i class="fa-solid fa-microscope"></i> EXPLORE RESEARCH
-                        </a>
-                        <a href="#experience" class="btn btn-secondary">
-                            <i class="fa-solid fa-briefcase"></i> VIEW EXPERIENCE
-                        </a>
-                        <a href="#contact" class="btn btn-outline">
-                            <i class="fa-solid fa-paper-plane"></i> GET IN TOUCH
-                        </a>
-                    </div>
-
-                    <div class="contact-pills">
-                        <a href="mailto:manikantavella48@gmail.com" class="pill-item">
-                            <i class="fa-solid fa-envelope"></i> manikantavella48@gmail.com                        </a>
-                        <a href="https://wa.me/918978970366" target="_blank" rel="noopener noreferrer" class="pill-item" title="Chat on WhatsApp">
-                            <i class="fa-brands fa-whatsapp" style="color:#25D366; font-size:1.05rem;"></i> +91 8978970366                        </a>
-                        <span class="pill-item">
-                            <i class="fa-solid fa-location-dot"></i> Vizianagaram, AP, India                        </span>
-                    </div>
+            <div class="left">
+                <div data-build="Name">
+                    <p class="hello">Hello, I'm</p>
+                    <h1>Vella<br>Manikanta<em>.</em></h1>
                 </div>
-
-                <!-- Terminal Side Widget -->
-                <div class="hero-terminal">
-                    <div class="terminal-header">
-                        <div class="terminal-dots">
-                            <span class="dot red"></span>
-                            <span class="dot yellow"></span>
-                            <span class="dot green"></span>
-                        </div>
-                        <div class="terminal-title">manikanta@mvgr: ~ (bash)</div>
-                        <button class="terminal-copy" id="terminal-copy-btn" title="Copy profile output">
-                            <i class="fa-regular fa-copy"></i>
-                        </button>
-                    </div>
-                    <div class="terminal-body" id="terminal-body">
-                        <div class="terminal-line"><span class="prompt">$</span> <span class="cmd">whoami</span></div>
-                        <div class="terminal-output">Vella Manikanta | Assistant Professor | Data Engineer</div>
-                        
-                        <div class="terminal-line"><span class="prompt">$</span> <span class="cmd">cat status.json</span></div>
-                        <div class="terminal-output json-output">
-{
-  <span class="json-key">"role"</span>: <span class="json-str">"Assistant Professor"</span>,
-  <span class="json-key">"dept"</span>: <span class="json-str">"Department of Data Engineering"</span>,
-  <span class="json-key">"institution"</span>: <span class="json-str">"MVGR College of Engineering (Autonomous)"</span>,
-  <span class="json-key">"experience"</span>: <span class="json-str">"8+ Years"</span>,
-  <span class="json-key">"location"</span>: <span class="json-str">"Vizianagaram, AP, India"</span>,
-  <span class="json-key">"publications"</span>: <span class="json-num">6</span>,
-  <span class="json-key">"sih_mentor"</span>: <span class="json-bool">true</span>
-}</div>
-
-                        <div class="terminal-line"><span class="prompt">$</span> <span class="cmd">cat core_skills.txt</span></div>
-                        <div class="terminal-output">Web Technologies, Data Structures, Object Oriented Programming (Java/C++), Operating Systems, Machine Learning, Deep Learning, Computer Networks</div>
-
-                        <div class="terminal-line"><span class="prompt">$</span> <span class="cmd">echo $OBJECTIVE</span></div>
-                        <div class="terminal-output">"Seeking a challenging position enabling me to utilize my competence & innovative skills with emerging technologies."</div>
-
-                        <div class="terminal-input-line">
-                            <span class="prompt">$</span>
-                            <input type="text" id="terminal-input" placeholder="Type 'help', 'publications', 'exp', 'skills', 'clear'" autocomplete="off">
-                        </div>
-                    </div>
+                <p class="role" data-build="Role">Assistant Professor · Data Engineering</p>
+                <p class="hero-bio" data-build="Intro">
+                    Specializing in Machine Learning, Deep Learning, Image Processing, Map-Reduce &amp; Blockchain Data Security.                </p>
+                <div class="row" data-build="Buttons">
+                    <a class="btn" href="#research">Explore Research</a>
+                    <a class="btn line" href="#contact">Get in Touch</a>
                 </div>
+            </div>
+
+            <div class="right">
+                <div class="card" data-build="Focus">
+                    <div class="card-top">
+                        <span>What I do</span>
+                        <span>Vizianagaram, AP, India</span>
+                    </div>
+                    <h2>Turning data &amp; AI into research that matters</h2>
+                    <p>MVGR College of Engineering (Autonomous) · Teaching, mentoring &amp; publishing.</p>
+                </div>
+                <div class="card stat" data-build="Stat 1">
+                    <b>8+</b>
+                    Years teaching
+                </div>
+                <div class="card stat" data-build="Stat 2">
+                    <b>6</b>
+                    Publications
+                </div>
+                <div class="card stat" data-build="Stat 3">
+                    <b>31</b>
+                    Certifications
+                </div>
+            </div>
+
+            <div class="marquee" aria-hidden="true">
+                <ul>
+                                            <li>Python</li>
+                                            <li>Java</li>
+                                            <li>C/C++</li>
+                                            <li>TensorFlow</li>
+                                            <li>OpenCV</li>
+                                            <li>Power BI</li>
+                                            <li>HTML5</li>
+                                            <li>CSS3</li>
+                                            <li>JavaScript</li>
+                                            <li>React JS</li>
+                                            <li>Node JS</li>
+                                            <li>SQL / BigData</li>
+                                            <li>Machine Learning</li>
+                                            <li>Deep Learning</li>
+                                            <li>Data Engineering</li>
+                                            <li>Blockchain Security</li>
+                                    </ul>
+                <ul>
+                                            <li>Python</li>
+                                            <li>Java</li>
+                                            <li>C/C++</li>
+                                            <li>TensorFlow</li>
+                                            <li>OpenCV</li>
+                                            <li>Power BI</li>
+                                            <li>HTML5</li>
+                                            <li>CSS3</li>
+                                            <li>JavaScript</li>
+                                            <li>React JS</li>
+                                            <li>Node JS</li>
+                                            <li>SQL / BigData</li>
+                                            <li>Machine Learning</li>
+                                            <li>Deep Learning</li>
+                                            <li>Data Engineering</li>
+                                            <li>Blockchain Security</li>
+                                    </ul>
             </div>
         </section>
 
-        <!-- About Section -->
-        <section class="section" id="about">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Who Am I<span class="accent-dot">?</span></h2>
-                    <div class="section-line"></div>
-                </div>
-
-                <div class="about-grid">
-                    <div class="about-card main-bio">
-                        <div class="bio-header-wrap">
-                            <div class="profile-avatar-container">
-                                <img src="profile.jpg" alt="Vella Manikanta" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                                <div class="profile-avatar-fallback">
-                                    <i class="fa-solid fa-user-tie"></i>
-                                </div>
-                            </div>
-                            <div>
-                                <h3>Academician & Technology Educator</h3>
-                                <p class="bio-subtitle-tag"><i class="fa-solid fa-graduation-cap"></i> MVGR College of Engineering (Autonomous)</p>
-                            </div>
-                        </div>
-                        <p>
-                            I am a dedicated <strong>Assistant Professor</strong> in the Department of Data Engineering at MVGR College of Engineering (Autonomous), Vizianagaram, AP, India. With over <strong>8+ years of continuous teaching experience</strong> across computer science disciplines, my goal is to nurture innovation, problem-solving, and critical thinking capabilities among engineering students.
-                        </p>
-
-                        <div class="bio-highlights">
-                                                            <div class="highlight-item">
-                                    <i class="fa-solid fa-circle-check"></i>
-                                    <span>Dedicated educator &amp; researcher with over 9+ years of academic &amp; industrial experience.</span>
-                                </div>
-                                                            <div class="highlight-item">
-                                    <i class="fa-solid fa-circle-check"></i>
-                                    <span>Published high-impact research papers in Springer Nature, AIP Conference Proceedings, and International Journals.</span>
-                                </div>
-                                                            <div class="highlight-item">
-                                    <i class="fa-solid fa-circle-check"></i>
-                                    <span>Active mentor for national initiatives including Smart India Hackathon (SIH 2024).</span>
-                                </div>
-                                                    </div>
-                    </div>
-
-                    <div class="stats-grid">
-                        <div class="stat-card">
-                            <div class="stat-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
-                            <div class="stat-number" data-target="8">8+</div>
-                            <div class="stat-label">Years Teaching Experience</div>
-                        </div>
-
-                        <div class="stat-card">
-                            <div class="stat-icon"><div class="stat-icon"><i class="fa-solid fa-book-open"></i></div></div>
-                            <div class="stat-number" data-target="6">6</div>
-                            <div class="stat-label">Research Publications</div>
-                        </div>
-
-                        <div class="stat-card">
-                            <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="stat-number" data-target="31">31</div>
-                            <div class="stat-label">FDPs & Certifications</div>
-                        </div>
-
-                        <div class="stat-card">
-                            <div class="stat-icon"><i class="fa-solid fa-users-gear"></i></div>
-                            <div class="stat-number" data-target="500">500+</div>
-                            <div class="stat-label">Students Mentored</div>
-                        </div>
+        <!-- About & Academic Identity -->
+        <section id="about" class="pad two">
+            <div>
+                <div class="about-photo-wrap" data-build="Portrait">
+                    <img src="assets/images/about-workspace.jpg" alt="Vella Manikanta at desk">
+                    <div class="about-photo-badge">
+                        <span>Department of Data Engineering</span>
+                        <span>MVGR(A)</span>
                     </div>
                 </div>
 
-                                <!-- Academic Identity Widget -->
-                <div class="academic-identity-card">
-                    <div class="identity-header">
-                        <i class="fa-solid fa-id-card-clip"></i>
-                        <h3>Academic Identity</h3>
-                    </div>
+                <dl class="bio-dl" data-build="Profile">
+                    <dt>Position</dt>
+                    <dd>Assistant Professor</dd>
+                    <dt>Department</dt>
+                    <dd>Department of Data Engineering</dd>
+                    <dt>Institution</dt>
+                    <dd>MVGR College of Engineering (Autonomous)</dd>
+                    <dt>Location</dt>
+                    <dd>Vizianagaram, AP, India</dd>
+                    <dt>Students Mentored</dt>
+                    <dd>500+</dd>
+                </dl>
+            </div>
+
+            <div>
+                <span class="tag">01 // Who Am I</span>
+                <h2 class="huge" style="margin-bottom:26px;">Academician &amp; <em>Researcher.</em></h2>
+                <p id="story">
+                    Dedicated educator &amp; researcher in Department of Data Engineering at MVGR College of Engineering (Autonomous), mentoring innovators and building intelligent data systems.
+                </p>
+
+                <ul class="about-bullets">
+                                            <li><i class="fa-solid fa-circle-check"></i><span>Dedicated educator &amp; researcher with over 9+ years of academic &amp; industrial experience.</span></li>
+                                            <li><i class="fa-solid fa-circle-check"></i><span>Published high-impact research papers in Springer Nature, AIP Conference Proceedings, and International Journals.</span></li>
+                                            <li><i class="fa-solid fa-circle-check"></i><span>Active mentor for national initiatives including Smart India Hackathon (SIH 2024).</span></li>
+                                    </ul>
+
+                <div class="identity-block">
+                    <span class="tag">Verified Academic Identity</span>
                     <div class="identity-grid">
-                        <div class="identity-item">
-                            <div class="identity-icon"><i class="fa-solid fa-id-badge" style="color: #38bdf8;"></i></div>
-                            <div class="identity-info">
-                                <span class="identity-label">Employee Id</span>
+                        <div class="card identity-card">
+                            <div class="identity-icon"><i class="fa-solid fa-id-badge"></i></div>
+                            <div>
+                                <span class="identity-label">Employee ID</span>
                                 <span class="identity-val">2307030947</span>
                             </div>
                         </div>
-                        <div class="identity-item">
-                            <div class="identity-icon"><i class="fa-brands fa-orcid" style="color: #a6ce39;"></i></div>
-                            <div class="identity-info">
-                                <span class="identity-label">Orcid Id</span>
+                        <div class="card identity-card">
+                            <div class="identity-icon"><i class="fa-brands fa-orcid"></i></div>
+                            <div>
+                                <span class="identity-label">ORCID ID</span>
                                 <a href="https://orcid.org/0009-0002-0744-6315" target="_blank" rel="noopener noreferrer" class="identity-val link">
-                                    0009-0002-0744-6315 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.7rem;"></i>
+                                    0009-0002-0744-6315 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:11px;"></i>
                                 </a>
                             </div>
                         </div>
-                        <div class="identity-item">
-                            <div class="identity-icon"><i class="fa-solid fa-microscope" style="color: #0077b5;"></i></div>
-                            <div class="identity-info">
-                                <span class="identity-label">Scopus Id</span>
+                        <div class="card identity-card">
+                            <div class="identity-icon"><i class="fa-solid fa-microscope"></i></div>
+                            <div>
+                                <span class="identity-label">Scopus ID</span>
                                 <a href="https://www.scopus.com/authid/detail.uri?authorId=57217184378" target="_blank" rel="noopener noreferrer" class="identity-val link">
-                                    57217184378 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.7rem;"></i>
+                                    57217184378 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:11px;"></i>
                                 </a>
                             </div>
                         </div>
-                        <div class="identity-item">
+                        <div class="card identity-card">
                             <div class="identity-icon"><span class="researcher-r">R</span></div>
-                            <div class="identity-info">
-                                <span class="identity-label">Researcher Id</span>
+                            <div>
+                                <span class="identity-label">Researcher ID</span>
                                 <a href="https://www.webofscience.com/wos/author/record/QLV-3474-2026" target="_blank" rel="noopener noreferrer" class="identity-val link">
-                                    QLV-3474-2026 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.7rem;"></i>
+                                    QLV-3474-2026 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:11px;"></i>
                                 </a>
                             </div>
                         </div>
-                        <div class="identity-item">
-                            <div class="identity-icon"><i class="fa-solid fa-graduation-cap" style="color: #4285f4;"></i></div>
-                            <div class="identity-info">
-                                <span class="identity-label">Google Scholar Id</span>
+                        <div class="card identity-card">
+                            <div class="identity-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div>
+                                <span class="identity-label">Google Scholar</span>
                                 <a href="https://scholar.google.com/citations?user=JW8H408AAAAJ" target="_blank" rel="noopener noreferrer" class="identity-val link">
-                                    JW8H408AAAAJ <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.7rem;"></i>
+                                    JW8H408AAAAJ <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:11px;"></i>
                                 </a>
                             </div>
                         </div>
-                        <div class="identity-item">
-                            <div class="identity-icon"><i class="fa-solid fa-building-columns" style="color: #ec4899;"></i></div>
-                            <div class="identity-info">
-                                <span class="identity-label">Vidwan Id</span>
+                        <div class="card identity-card">
+                            <div class="identity-icon"><i class="fa-solid fa-building-columns"></i></div>
+                            <div>
+                                <span class="identity-label">Vidwan ID</span>
                                 <a href="https://vidwan.inflibnet.ac.in/profile/521179" target="_blank" rel="noopener noreferrer" class="identity-val link">
-                                    521179 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.7rem;"></i>
+                                    521179 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:11px;"></i>
                                 </a>
                             </div>
                         </div>
@@ -285,1073 +229,1130 @@
         </section>
 
         <!-- Experience Section -->
-        <section class="section section-alt" id="experience">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Professional Logs<span class="accent-dot">.</span></h2>
-                    <div class="section-line"></div>
+        <section id="experience" class="pad">
+            <div class="head">
+                <div>
+                    <span class="tag">02 // Career Timeline</span>
+                    <h2 class="huge">Professional <em>Logs.</em></h2>
                 </div>
-
-                <div class="timeline-container">
-                                            <div class="timeline-item">
-                            <div class="timeline-marker">
-                                <i class="fa-solid fa-briefcase"></i>
-                            </div>
-                            <div class="timeline-card">
-                                <div class="timeline-header">
-                                    <div>
-                                        <h3 class="role-title">Assistant Professor</h3>
-                                        <h4 class="company-name"><i class="fa-solid fa-building"></i> MVGR College of Engineering (Autonomous)</h4>
-                                    </div>
-                                    <div class="timeline-date">
-                                        <i class="fa-regular fa-calendar-days"></i> 03 July 2023 – Present                                    </div>
-                                </div>
-                                <div class="timeline-location">
-                                    <i class="fa-solid fa-location-dot"></i> Vizianagaram, Andhra Pradesh                                </div>
-                                <ul class="timeline-bullets">
-                                                                            <li>Delivering advanced coursework in Data Engineering, Computer Networks, and Machine Learning.</li>
-                                                                            <li>Guiding undergraduate &amp; postgraduate thesis research projects in Deep Learning &amp; Medical Image Processing.</li>
-                                                                            <li>Serving as coordinator and participant in AICTE ATAL FDPs, workshops, and institutional committees.</li>
-                                                                    </ul>
-                            </div>
-                        </div>
-                                            <div class="timeline-item">
-                            <div class="timeline-marker">
-                                <i class="fa-solid fa-briefcase"></i>
-                            </div>
-                            <div class="timeline-card">
-                                <div class="timeline-header">
-                                    <div>
-                                        <h3 class="role-title">Assistant Professor</h3>
-                                        <h4 class="company-name"><i class="fa-solid fa-building"></i> Raghu Institute of Technology (Autonomous)</h4>
-                                    </div>
-                                    <div class="timeline-date">
-                                        <i class="fa-regular fa-calendar-days"></i> 2 July 2018 – 30 June 2023                                    </div>
-                                </div>
-                                <div class="timeline-location">
-                                    <i class="fa-solid fa-location-dot"></i> Visakhapatnam, Andhra Pradesh                                </div>
-                                <ul class="timeline-bullets">
-                                                                            <li>Taught core CSE/IT subjects including Object-Oriented Programming, Operating Systems, and Network Security.</li>
-                                                                            <li>Organized departmental technical quizzes, webinars, and faculty development workshops.</li>
-                                                                            <li>Published research on Map-Reduce document clustering, Ethereum user management, and wireless sensor routing.</li>
-                                                                    </ul>
-                            </div>
-                        </div>
-                                    </div>
+                <p>Teaching core computer science, guiding deep learning research, and coordinating national faculty programs.</p>
             </div>
-        </section>
 
-        <!-- Skills Section -->
-        <section class="section" id="skills">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Capabilities & Tools<span class="accent-dot">.</span></h2>
-                    <div class="section-line"></div>
-                </div>
-
-                <div class="skills-wrapper">
-                    <!-- Research Domains & Core Focus -->
-                    <div class="skill-category-card">
-                        <div class="category-header">
-                            <i class="fa-solid fa-brain"></i>
-                            <h3>Research Domains</h3>
-                        </div>
-                        <div class="skill-list">
-                                                            <div class="skill-pill"><i class="fa-solid fa-microscope"></i> Map-Reduce &amp; Big Data Clustering</div>
-                                                            <div class="skill-pill"><i class="fa-solid fa-microscope"></i> Medical Image Segmentation (Retinal / Skin)</div>
-                                                            <div class="skill-pill"><i class="fa-solid fa-microscope"></i> Blockchain &amp; Distributed User Management</div>
-                                                            <div class="skill-pill"><i class="fa-solid fa-microscope"></i> Wireless Sensor Network Routing</div>
-                                                            <div class="skill-pill"><i class="fa-solid fa-microscope"></i> Data Security &amp; Auditing Models</div>
+            <div class="cards two-col big jobs">
+                                    <div class="card" data-build="Role 1">
+                        <div class="exp-meta">
+                            <span class="card-index" style="margin:0;">01 // 03 July 2023 – Present</span>
+                                                            <span class="badge-chip">Current</span>
                                                     </div>
+                        <h3>Assistant Professor</h3>
+                        <p class="exp-org"><i class="fa-solid fa-building" style="color:var(--red-soft);"></i> MVGR College of Engineering (Autonomous)</p>
+                        <p class="exp-loc"><i class="fa-solid fa-location-dot"></i> Vizianagaram, Andhra Pradesh</p>
+                        <ul class="exp-bullets">
+                                                            <li>Delivering advanced coursework in Data Engineering, Computer Networks, and Machine Learning.</li>
+                                                            <li>Guiding undergraduate &amp; postgraduate thesis research projects in Deep Learning &amp; Medical Image Processing.</li>
+                                                            <li>Serving as coordinator and participant in AICTE ATAL FDPs, workshops, and institutional committees.</li>
+                                                    </ul>
                     </div>
-
-                    <!-- Frameworks & Technologies -->
-                    <div class="skill-category-card">
-                        <div class="category-header">
-                            <i class="fa-solid fa-cubes"></i>
-                            <h3>Technologies & Tools</h3>
-                        </div>
-                        <div class="skill-list">
-                                                            <div class="skill-pill"><i class="fa-solid fa-laptop-code"></i> Python</div>
-                                                            <div class="skill-pill"><i class="fa-solid fa-laptop-code"></i> Java</div>
-                                                            <div class="skill-pill"><i class="fa-solid fa-laptop-code"></i> C/C++</div>
-                                                            <div class="skill-pill"><i class="fa-solid fa-laptop-code"></i> TensorFlow</div>
-                                                            <div class="skill-pill"><i class="fa-solid fa-laptop-code"></i> OpenCV</div>
-                                                            <div class="skill-pill"><i class="fa-solid fa-laptop-code"></i> Power BI</div>
+                                    <div class="card" data-build="Role 2">
+                        <div class="exp-meta">
+                            <span class="card-index" style="margin:0;">02 // 2 July 2018 – 30 June 2023</span>
                                                     </div>
+                        <h3>Assistant Professor</h3>
+                        <p class="exp-org"><i class="fa-solid fa-building" style="color:var(--red-soft);"></i> Raghu Institute of Technology (Autonomous)</p>
+                        <p class="exp-loc"><i class="fa-solid fa-location-dot"></i> Visakhapatnam, Andhra Pradesh</p>
+                        <ul class="exp-bullets">
+                                                            <li>Taught core CSE/IT subjects including Object-Oriented Programming, Operating Systems, and Network Security.</li>
+                                                            <li>Organized departmental technical quizzes, webinars, and faculty development workshops.</li>
+                                                            <li>Published research on Map-Reduce document clustering, Ethereum user management, and wireless sensor routing.</li>
+                                                    </ul>
                     </div>
-
-                    <!-- Web & Systems -->
-                    <div class="skill-category-card">
-                        <div class="category-header">
-                            <i class="fa-solid fa-code"></i>
-                            <h3>Languages & Web Tech</h3>
-                        </div>
-                        <div class="skill-list">
-                                                            <div class="skill-pill"><i class="fa-brands fa-html5"></i> HTML5</div>
-                                                            <div class="skill-pill"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
-                                                            <div class="skill-pill"><i class="fa-brands fa-js"></i> JavaScript</div>
-                                                            <div class="skill-pill"><i class="fa-brands fa-react"></i> React JS</div>
-                                                            <div class="skill-pill"><i class="fa-brands fa-node-js"></i> Node JS</div>
-                                                            <div class="skill-pill"><i class="fa-solid fa-database"></i> SQL / BigData</div>
-                                                    </div>
-                    </div>
-
-                    <!-- Subjects Taught (Featured Card) -->
-                    <div class="skill-category-card featured-category">
-                        <div class="category-header">
-                            <i class="fa-solid fa-chalkboard"></i>
-                            <h3>Subjects Taught</h3>
-                        </div>
-                        <div class="subjects-grid">
-                                                            <div class="subject-card">
-                                    <i class="fa-solid fa-globe"></i>
-                                    <span>Web Technologies</span>
-                                </div>
-                                                            <div class="subject-card">
-                                    <i class="fa-solid fa-sitemap"></i>
-                                    <span>Data Structures</span>
-                                </div>
-                                                            <div class="subject-card">
-                                    <i class="fa-solid fa-cubes-stacked"></i>
-                                    <span>Object Oriented Programming (Java/C++)</span>
-                                </div>
-                                                            <div class="subject-card">
-                                    <i class="fa-solid fa-gears"></i>
-                                    <span>Operating Systems</span>
-                                </div>
-                                                            <div class="subject-card">
-                                    <i class="fa-solid fa-brain"></i>
-                                    <span>Machine Learning</span>
-                                </div>
-                                                            <div class="subject-card">
-                                    <i class="fa-solid fa-atom"></i>
-                                    <span>Deep Learning</span>
-                                </div>
-                                                            <div class="subject-card">
-                                    <i class="fa-solid fa-network-wired"></i>
-                                    <span>Computer Networks</span>
-                                </div>
-                                                    </div>
-                    </div>
-                </div>
-            </div>
+                            </div>
         </section>
 
         <!-- Research Publications Section -->
-        <section class="section section-alt" id="research">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Research Publications<span class="accent-dot">.</span></h2>
-                    <div class="section-line"></div>
+        <section id="research" class="pad">
+            <div class="head">
+                <div>
+                    <span class="tag">03 // Scholarly Output</span>
+                    <h2 class="huge">Research <em>Work.</em></h2>
                 </div>
+                <p>Peer-reviewed papers published across Springer Nature, AIP Conference Proceedings, and international journals.</p>
+            </div>
 
-                <div class="research-toolbar">
-                    <div class="search-box">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                        <input type="text" id="paper-search" placeholder="Search publications by title, publisher, topic...">
-                    </div>
-                    <div class="filter-buttons">
-                        <button class="filter-btn active" data-filter="all">All (6)</button>
-                        <button class="filter-btn" data-filter="springer">Springer</button>
-                        <button class="filter-btn" data-filter="aip">AIP</button>
-                        <button class="filter-btn" data-filter="journals">International Journals</button>
-                    </div>
+            <div class="toolbar">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="paper-search" placeholder="Search publications by title, venue, DOI...">
                 </div>
+                <div class="filter-buttons">
+                    <button class="filter-pill filter-btn active" data-filter="all">All (6)</button>
+                    <button class="filter-pill filter-btn" data-filter="springer">Springer</button>
+                    <button class="filter-pill filter-btn" data-filter="aip">AIP</button>
+                    <button class="filter-pill filter-btn" data-filter="journals">International Journals</button>
+                </div>
+            </div>
 
-                <div class="publications-grid" id="publications-grid">
-                                            <div class="pub-card" data-publisher="springer">
+            <div class="cards" id="publications-grid">
+                                    <div class="card pub-card" data-publisher="springer">
+                        <div>
                             <div class="pub-header">
-                                <span class="pub-badge springer-badge">
-                                    <i class="fa-solid fa-book"></i> Springer Nature                                </span>
-                                <span class="pub-type" style="font-weight:700; color:var(--accent-cyan);">18 August 2026</span>
+                                <span class="badge-chip">
+                                    <i class="fa-solid fa-book"></i>
+                                    Springer Nature                                </span>
+                                <span class="date-chip">18 August 2026</span>
                             </div>
                             <h3 class="pub-title">Enhanced Document Clustering Using Residue Modulo Partitioner in Map-Reduce Framework</h3>
-                            <p class="pub-authors">Vella Manikanta et al.</p>
-                                                            <p class="pub-summary" style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-amber);">
-                                    <i class="fa-solid fa-fingerprint"></i> DOI: 10.1007/978-3-032-35516-4_6                                </p>
-                                                        <div class="pub-footer">
-                                                                    <a href="https://doi.org/10.1007/978-3-032-35516-4_6" target="_blank" rel="noopener noreferrer" class="btn-link" style="color: var(--accent-cyan);">
-                                        <i class="fa-solid fa-external-link"></i> DOI Link
-                                    </a>
-                                                                <button class="btn-link" onclick="openPaperModal(0)"><i class="fa-solid fa-expand"></i> Details</button>
-                            </div>
+                            <p>Vella Manikanta et al.</p>
+                                                            <p class="pub-doi"><i class="fa-solid fa-fingerprint"></i> DOI: 10.1007/978-3-032-35516-4_6</p>
+                                                    </div>
+                        <div class="card-actions">
+                                                            <a href="https://doi.org/10.1007/978-3-032-35516-4_6" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> DOI Link
+                                </a>
+                                                        <button class="btn-link" onclick="openPaperModal(0)">
+                                <i class="fa-solid fa-expand"></i> Read Abstract
+                            </button>
                         </div>
-                                            <div class="pub-card" data-publisher="aip">
+                    </div>
+                                    <div class="card pub-card" data-publisher="aip">
+                        <div>
                             <div class="pub-header">
-                                <span class="pub-badge aip-badge">
-                                    <i class="fa-solid fa-atom"></i> AIP Conference Proceedings                                </span>
-                                <span class="pub-type" style="font-weight:700; color:var(--accent-cyan);">09 July 2025</span>
+                                <span class="badge-chip">
+                                    <i class="fa-solid fa-atom"></i>
+                                    AIP Conference Proceedings                                </span>
+                                <span class="date-chip">09 July 2025</span>
                             </div>
                             <h3 class="pub-title">Efficient skin disease detection with CNNs</h3>
-                            <p class="pub-authors">Vella Manikanta et al.</p>
-                                                            <p class="pub-summary" style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-amber);">
-                                    <i class="fa-solid fa-fingerprint"></i> DOI: 10.1063/5.0284693                                </p>
-                                                        <div class="pub-footer">
-                                                                    <a href="https://doi.org/10.1063/5.0284693" target="_blank" rel="noopener noreferrer" class="btn-link" style="color: var(--accent-cyan);">
-                                        <i class="fa-solid fa-external-link"></i> DOI Link
-                                    </a>
-                                                                <button class="btn-link" onclick="openPaperModal(1)"><i class="fa-solid fa-expand"></i> Details</button>
-                            </div>
+                            <p>Vella Manikanta et al.</p>
+                                                            <p class="pub-doi"><i class="fa-solid fa-fingerprint"></i> DOI: 10.1063/5.0284693</p>
+                                                    </div>
+                        <div class="card-actions">
+                                                            <a href="https://doi.org/10.1063/5.0284693" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> DOI Link
+                                </a>
+                                                        <button class="btn-link" onclick="openPaperModal(1)">
+                                <i class="fa-solid fa-expand"></i> Read Abstract
+                            </button>
                         </div>
-                                            <div class="pub-card" data-publisher="springer">
+                    </div>
+                                    <div class="card pub-card" data-publisher="springer">
+                        <div>
                             <div class="pub-header">
-                                <span class="pub-badge springer-badge">
-                                    <i class="fa-solid fa-book"></i> Springer International                                </span>
-                                <span class="pub-type" style="font-weight:700; color:var(--accent-cyan);">14 May 2024</span>
+                                <span class="badge-chip">
+                                    <i class="fa-solid fa-book"></i>
+                                    Springer International                                </span>
+                                <span class="date-chip">14 May 2024</span>
                             </div>
                             <h3 class="pub-title">DR-HIPI: Performance Evaluation of Retinal Images for DR Lesion Segmentation Using the HIPI Architecture</h3>
-                            <p class="pub-authors">Vella Manikanta et al.</p>
-                                                            <p class="pub-summary" style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-amber);">
-                                    <i class="fa-solid fa-fingerprint"></i> DOI: 10.1007/978-3-031-51163-9_14                                </p>
-                                                        <div class="pub-footer">
-                                                                    <a href="https://doi.org/10.1007/978-3-031-51163-9_14" target="_blank" rel="noopener noreferrer" class="btn-link" style="color: var(--accent-cyan);">
-                                        <i class="fa-solid fa-external-link"></i> DOI Link
-                                    </a>
-                                                                <button class="btn-link" onclick="openPaperModal(2)"><i class="fa-solid fa-expand"></i> Details</button>
-                            </div>
+                            <p>Vella Manikanta et al.</p>
+                                                            <p class="pub-doi"><i class="fa-solid fa-fingerprint"></i> DOI: 10.1007/978-3-031-51163-9_14</p>
+                                                    </div>
+                        <div class="card-actions">
+                                                            <a href="https://doi.org/10.1007/978-3-031-51163-9_14" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> DOI Link
+                                </a>
+                                                        <button class="btn-link" onclick="openPaperModal(2)">
+                                <i class="fa-solid fa-expand"></i> Read Abstract
+                            </button>
                         </div>
-                                            <div class="pub-card" data-publisher="journals">
+                    </div>
+                                    <div class="card pub-card" data-publisher="journals">
+                        <div>
                             <div class="pub-header">
-                                <span class="pub-badge journal-badge">
-                                    <i class="fa-solid fa-newspaper"></i> IJETT (International Journal of Engineering Trends and Technology)                                </span>
-                                <span class="pub-type" style="font-weight:700; color:var(--accent-cyan);">Year 2020</span>
+                                <span class="badge-chip">
+                                    <i class="fa-solid fa-newspaper"></i>
+                                    IJETT (International Journal of Engineering Trends and Technology)                                </span>
+                                <span class="date-chip">Year 2020</span>
                             </div>
                             <h3 class="pub-title">A Hybrid Cluster based Routing model for wireless sensor Networks</h3>
-                            <p class="pub-authors">Vella Manikanta et al.</p>
-                                                            <p class="pub-summary" style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-amber);">
-                                    <i class="fa-solid fa-fingerprint"></i> DOI: 10.14445/22315381/IJETT-V68I1P214                                </p>
-                                                        <div class="pub-footer">
-                                                                    <a href="https://doi.org/10.14445/22315381/IJETT-V68I1P214" target="_blank" rel="noopener noreferrer" class="btn-link" style="color: var(--accent-cyan);">
-                                        <i class="fa-solid fa-external-link"></i> DOI Link
-                                    </a>
-                                                                <button class="btn-link" onclick="openPaperModal(3)"><i class="fa-solid fa-expand"></i> Details</button>
-                            </div>
+                            <p>Vella Manikanta et al.</p>
+                                                            <p class="pub-doi"><i class="fa-solid fa-fingerprint"></i> DOI: 10.14445/22315381/IJETT-V68I1P214</p>
+                                                    </div>
+                        <div class="card-actions">
+                                                            <a href="https://doi.org/10.14445/22315381/IJETT-V68I1P214" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> DOI Link
+                                </a>
+                                                        <button class="btn-link" onclick="openPaperModal(3)">
+                                <i class="fa-solid fa-expand"></i> Read Abstract
+                            </button>
                         </div>
-                                            <div class="pub-card" data-publisher="journals">
+                    </div>
+                                    <div class="card pub-card" data-publisher="journals">
+                        <div>
                             <div class="pub-header">
-                                <span class="pub-badge journal-badge">
-                                    <i class="fa-solid fa-newspaper"></i> IJITEE (International Journal of Innovative Technology and Exploring Engineering)                                </span>
-                                <span class="pub-type" style="font-weight:700; color:var(--accent-cyan);">10 December 2019</span>
+                                <span class="badge-chip">
+                                    <i class="fa-solid fa-newspaper"></i>
+                                    IJITEE (International Journal of Innovative Technology and Exploring Engineering)                                </span>
+                                <span class="date-chip">10 December 2019</span>
                             </div>
                             <h3 class="pub-title">An Efficient Technique for Managing User Information using Ethereum Network</h3>
-                            <p class="pub-authors">Vella Manikanta et al.</p>
-                                                            <p class="pub-summary" style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-amber);">
-                                    <i class="fa-solid fa-fingerprint"></i> DOI: 10.35940/ijitee.b7585.129219                                </p>
-                                                        <div class="pub-footer">
-                                                                    <a href="https://doi.org/10.35940/ijitee.b7585.129219" target="_blank" rel="noopener noreferrer" class="btn-link" style="color: var(--accent-cyan);">
-                                        <i class="fa-solid fa-external-link"></i> DOI Link
-                                    </a>
-                                                                <button class="btn-link" onclick="openPaperModal(4)"><i class="fa-solid fa-expand"></i> Details</button>
-                            </div>
+                            <p>Vella Manikanta et al.</p>
+                                                            <p class="pub-doi"><i class="fa-solid fa-fingerprint"></i> DOI: 10.35940/ijitee.b7585.129219</p>
+                                                    </div>
+                        <div class="card-actions">
+                                                            <a href="https://doi.org/10.35940/ijitee.b7585.129219" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> DOI Link
+                                </a>
+                                                        <button class="btn-link" onclick="openPaperModal(4)">
+                                <i class="fa-solid fa-expand"></i> Read Abstract
+                            </button>
                         </div>
-                                            <div class="pub-card" data-publisher="journals">
+                    </div>
+                                    <div class="card pub-card" data-publisher="journals">
+                        <div>
                             <div class="pub-header">
-                                <span class="pub-badge journal-badge">
-                                    <i class="fa-solid fa-newspaper"></i> IJETT (International Journal of Engineering Trends and Technology)                                </span>
-                                <span class="pub-type" style="font-weight:700; color:var(--accent-cyan);">Year 2017</span>
+                                <span class="badge-chip">
+                                    <i class="fa-solid fa-newspaper"></i>
+                                    IJETT (International Journal of Engineering Trends and Technology)                                </span>
+                                <span class="date-chip">Year 2017</span>
                             </div>
                             <h3 class="pub-title">A Secure and Hybrid Model for Auditing and Deduplication</h3>
-                            <p class="pub-authors">Vella Manikanta et al.</p>
-                                                            <p class="pub-summary" style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-amber);">
-                                    <i class="fa-solid fa-fingerprint"></i> DOI: 10.14445/22315381/IJETT-V51P210                                </p>
-                                                        <div class="pub-footer">
-                                                                    <a href="https://doi.org/10.14445/22315381/IJETT-V51P210" target="_blank" rel="noopener noreferrer" class="btn-link" style="color: var(--accent-cyan);">
-                                        <i class="fa-solid fa-external-link"></i> DOI Link
-                                    </a>
-                                                                <button class="btn-link" onclick="openPaperModal(5)"><i class="fa-solid fa-expand"></i> Details</button>
-                            </div>
+                            <p>Vella Manikanta et al.</p>
+                                                            <p class="pub-doi"><i class="fa-solid fa-fingerprint"></i> DOI: 10.14445/22315381/IJETT-V51P210</p>
+                                                    </div>
+                        <div class="card-actions">
+                                                            <a href="https://doi.org/10.14445/22315381/IJETT-V51P210" target="_blank" rel="noopener noreferrer" class="btn-link">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> DOI Link
+                                </a>
+                                                        <button class="btn-link" onclick="openPaperModal(5)">
+                                <i class="fa-solid fa-expand"></i> Read Abstract
+                            </button>
                         </div>
-                                    </div>
+                    </div>
+                            </div>
+        </section>
+
+        <!-- Skills & Capabilities Section -->
+        <section id="skills" class="pad">
+            <div class="head">
+                <div>
+                    <span class="tag">04 // Technical Stack</span>
+                    <h2 class="huge">Skills &amp; <em>Tools.</em></h2>
+                </div>
+                <p>Core research domains, machine learning frameworks, web technologies, and undergraduate/PG subjects taught.</p>
+            </div>
+
+            <div class="cards two-col big">
+                <div class="card">
+                    <span class="card-index">01 // Focus Areas</span>
+                    <h3>Research Domains</h3>
+                    <ul class="tags">
+                                                    <li><i class="fa-solid fa-microscope"></i>Map-Reduce &amp; Big Data Clustering</li>
+                                                    <li><i class="fa-solid fa-microscope"></i>Medical Image Segmentation (Retinal / Skin)</li>
+                                                    <li><i class="fa-solid fa-microscope"></i>Blockchain &amp; Distributed User Management</li>
+                                                    <li><i class="fa-solid fa-microscope"></i>Wireless Sensor Network Routing</li>
+                                                    <li><i class="fa-solid fa-microscope"></i>Data Security &amp; Auditing Models</li>
+                                            </ul>
+                </div>
+
+                <div class="card">
+                    <span class="card-index">02 // Engineering Stack</span>
+                    <h3>Technologies &amp; Tools</h3>
+                    <ul class="tags">
+                                                    <li><i class="fa-solid fa-laptop-code"></i>Python</li>
+                                                    <li><i class="fa-solid fa-laptop-code"></i>Java</li>
+                                                    <li><i class="fa-solid fa-laptop-code"></i>C/C++</li>
+                                                    <li><i class="fa-solid fa-laptop-code"></i>TensorFlow</li>
+                                                    <li><i class="fa-solid fa-laptop-code"></i>OpenCV</li>
+                                                    <li><i class="fa-solid fa-laptop-code"></i>Power BI</li>
+                                            </ul>
+                </div>
+
+                <div class="card">
+                    <span class="card-index">03 // Full-Stack &amp; Data</span>
+                    <h3>Languages &amp; Web Tech</h3>
+                    <ul class="tags">
+                                                    <li><i class="fa-brands fa-html5"></i>HTML5</li>
+                                                    <li><i class="fa-brands fa-css3-alt"></i>CSS3</li>
+                                                    <li><i class="fa-brands fa-js"></i>JavaScript</li>
+                                                    <li><i class="fa-brands fa-react"></i>React JS</li>
+                                                    <li><i class="fa-brands fa-node-js"></i>Node JS</li>
+                                                    <li><i class="fa-solid fa-database"></i>SQL / BigData</li>
+                                            </ul>
+                </div>
+
+                <div class="card">
+                    <span class="card-index">04 // Pedagogy</span>
+                    <h3>Subjects Taught</h3>
+                    <div class="subjects-grid">
+                                                    <div class="subject-item">
+                                <i class="fa-solid fa-globe"></i>
+                                <span>Web Technologies</span>
+                            </div>
+                                                    <div class="subject-item">
+                                <i class="fa-solid fa-sitemap"></i>
+                                <span>Data Structures</span>
+                            </div>
+                                                    <div class="subject-item">
+                                <i class="fa-solid fa-cubes-stacked"></i>
+                                <span>Object Oriented Programming (Java/C++)</span>
+                            </div>
+                                                    <div class="subject-item">
+                                <i class="fa-solid fa-gears"></i>
+                                <span>Operating Systems</span>
+                            </div>
+                                                    <div class="subject-item">
+                                <i class="fa-solid fa-brain"></i>
+                                <span>Machine Learning</span>
+                            </div>
+                                                    <div class="subject-item">
+                                <i class="fa-solid fa-atom"></i>
+                                <span>Deep Learning</span>
+                            </div>
+                                                    <div class="subject-item">
+                                <i class="fa-solid fa-network-wired"></i>
+                                <span>Computer Networks</span>
+                            </div>
+                                            </div>
+                </div>
             </div>
         </section>
 
-        <!-- Academic Profile / Education Section -->
-        <section class="section" id="education">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Academic Profile<span class="accent-dot">.</span></h2>
-                    <div class="section-line"></div>
+        <!-- Education Section -->
+        <section id="education" class="pad">
+            <div class="head">
+                <div>
+                    <span class="tag">05 // Qualifications</span>
+                    <h2 class="huge">Academic <em>Profile.</em></h2>
                 </div>
-
-                <div class="education-grid">
-                                            <div class="edu-card">
-                            <div class="edu-card-top">
-                                <div class="edu-icon"><i class="fa-solid fa-user-graduate"></i></div>
-                                <span class="edu-year-badge">2017</span>
-                            </div>
-                            <h3 class="edu-degree">M.Tech in Computer Science &amp; Engineering (CSE)</h3>
-                            <p class="edu-institution"><i class="fa-solid fa-university"></i> Avanthi Institute of Engineering &amp; Technology</p>
-                            <p class="edu-board"><i class="fa-solid fa-building-columns"></i> Vizianagaram · Affiliated to JNTUK</p>
-                        </div>
-                                            <div class="edu-card">
-                            <div class="edu-card-top">
-                                <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-                                <span class="edu-year-badge">2014</span>
-                            </div>
-                            <h3 class="edu-degree">B.Tech in Information Technology (IT)</h3>
-                            <p class="edu-institution"><i class="fa-solid fa-university"></i> LENDI Institute of Engineering &amp; Technology</p>
-                            <p class="edu-board"><i class="fa-solid fa-building-columns"></i> Vizianagaram · Affiliated to JNTUK</p>
-                        </div>
-                                            <div class="edu-card">
-                            <div class="edu-card-top">
-                                <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
-                                <span class="edu-year-badge">2009</span>
-                            </div>
-                            <h3 class="edu-degree">Intermediate (M.P.C)</h3>
-                            <p class="edu-institution"><i class="fa-solid fa-university"></i> Vivekavardini Junior College</p>
-                            <p class="edu-board"><i class="fa-solid fa-building-columns"></i> Board of Intermediate Education</p>
-                        </div>
-                                            <div class="edu-card">
-                            <div class="edu-card-top">
-                                <div class="edu-icon"><i class="fa-solid fa-book-open"></i></div>
-                                <span class="edu-year-badge">2007</span>
-                            </div>
-                            <h3 class="edu-degree">S.S.C (10th Standard)</h3>
-                            <p class="edu-institution"><i class="fa-solid fa-university"></i> Sacred Heart School</p>
-                            <p class="edu-board"><i class="fa-solid fa-building-columns"></i> Board of Secondary Education</p>
-                        </div>
-                                    </div>
+                <p>Formal degrees and academic foundations in Computer Science and Engineering.</p>
             </div>
+
+            <div class="cards big">
+                                    <div class="card">
+                        <div class="exp-meta">
+                            <span class="card-index" style="margin:0;">01 // 2017</span>
+                            <span class="badge-chip"><i class="fa-solid fa-user-graduate"></i></span>
+                        </div>
+                        <h3>M.Tech in Computer Science &amp; Engineering (CSE)</h3>
+                        <p class="exp-org" style="font-size:15px;"><i class="fa-solid fa-university" style="color:var(--red-soft);"></i> Avanthi Institute of Engineering &amp; Technology</p>
+                        <p><i class="fa-solid fa-building-columns"></i> Vizianagaram · Affiliated to JNTUK</p>
+                    </div>
+                                    <div class="card">
+                        <div class="exp-meta">
+                            <span class="card-index" style="margin:0;">02 // 2014</span>
+                            <span class="badge-chip"><i class="fa-solid fa-graduation-cap"></i></span>
+                        </div>
+                        <h3>B.Tech in Information Technology (IT)</h3>
+                        <p class="exp-org" style="font-size:15px;"><i class="fa-solid fa-university" style="color:var(--red-soft);"></i> LENDI Institute of Engineering &amp; Technology</p>
+                        <p><i class="fa-solid fa-building-columns"></i> Vizianagaram · Affiliated to JNTUK</p>
+                    </div>
+                                    <div class="card">
+                        <div class="exp-meta">
+                            <span class="card-index" style="margin:0;">03 // 2009</span>
+                            <span class="badge-chip"><i class="fa-solid fa-school"></i></span>
+                        </div>
+                        <h3>Intermediate (M.P.C)</h3>
+                        <p class="exp-org" style="font-size:15px;"><i class="fa-solid fa-university" style="color:var(--red-soft);"></i> Vivekavardini Junior College</p>
+                        <p><i class="fa-solid fa-building-columns"></i> Board of Intermediate Education</p>
+                    </div>
+                                    <div class="card">
+                        <div class="exp-meta">
+                            <span class="card-index" style="margin:0;">04 // 2007</span>
+                            <span class="badge-chip"><i class="fa-solid fa-book-open"></i></span>
+                        </div>
+                        <h3>S.S.C (10th Standard)</h3>
+                        <p class="exp-org" style="font-size:15px;"><i class="fa-solid fa-university" style="color:var(--red-soft);"></i> Sacred Heart School</p>
+                        <p><i class="fa-solid fa-building-columns"></i> Board of Secondary Education</p>
+                    </div>
+                            </div>
         </section>
 
         <!-- Certifications & Workshops Section -->
-        <section class="section section-alt" id="certifications">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Certifications & Workshops<span class="accent-dot">.</span></h2>
-                    <div class="section-line"></div>
+        <section id="certifications" class="pad">
+            <div class="head">
+                <div>
+                    <span class="tag">06 // Continuous Learning</span>
+                    <h2 class="huge">Certs &amp; <em>FDPs.</em></h2>
                 </div>
+                <p>Verified faculty development programs, NPTEL, AICTE ATAL, NVIDIA, and Infosys Springboard credentials.</p>
+            </div>
 
-                <div class="research-toolbar" style="margin-bottom:1.5rem;">
-                    <div class="search-box">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                        <input type="text" id="cert-search" placeholder="Search certifications, FDPs, institutes...">
-                    </div>
-                    <div class="filter-buttons">
-                        <button class="cert-filter-btn active" data-cert-filter="all">All (31)</button>
-                                                    <button class="cert-filter-btn" data-cert-filter="2026–2027">2026–2027</button>
-                                                    <button class="cert-filter-btn" data-cert-filter="2025–2026">2025–2026</button>
-                                                    <button class="cert-filter-btn" data-cert-filter="2024–2025">2024–2025</button>
-                                                    <button class="cert-filter-btn" data-cert-filter="2023–2024">2023–2024</button>
-                                                    <button class="cert-filter-btn" data-cert-filter="2020–2021">2020–2021</button>
-                                                    <button class="cert-filter-btn" data-cert-filter="2019–2020">2019–2020</button>
-                                            </div>
+            <div class="toolbar">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="cert-search" placeholder="Search certifications, FDPs, institutes...">
                 </div>
-
-                <div class="certifications-grid" id="certifications-grid">
-                                            <div class="cert-card" data-year="2026–2027" onclick="openCertModal('atal_ml_genai_2026')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">6-Day AICTE ATAL FDP</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">14/12/2026 to 19/12/2026</span>
-                                </div>
-                                <h3>AICTE ATAL Faculty Development Program on From Machine Learning to Generative AI: Building Skills, Applications and Responsible Adoption</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Amritsar Group of Colleges</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('atal_ml_genai_2026')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2026–2027" onclick="openCertModal('cert_1796453724986')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Faculty Enrichment Program (Virtual Training Program)</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">18-Nov-2026 TO 21-Nov-2026</span>
-                                </div>
-                                <h3>FEP – Generative AI &amp; Agentic AI</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Andhra Pradesh State Skill Development Corporation (APSSDC)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('cert_1796453724986')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2026–2027" onclick="openCertModal('infosys_intro_gen_ai_2026')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Course Completion Certificate</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">17-Nov-2026 (Issued: 18-Nov-2026)</span>
-                                </div>
-                                <h3>An Introduction to Generative AI</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Infosys Springboard (Infosys Limited)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('infosys_intro_gen_ai_2026')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2026–2027" onclick="openCertModal('infosys_ai_agents_2026')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Course Completion Certificate</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">17-Nov-2026</span>
-                                </div>
-                                <h3>AI Agents and Agentic AI for All</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Infosys Springboard (Infosys Limited)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('infosys_ai_agents_2026')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2026–2027" onclick="openCertModal('infosys_prompt_eng_2026')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Course Completion Certificate</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">17-Nov-2026</span>
-                                </div>
-                                <h3>Prompt Engineering</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Infosys Springboard (Infosys Limited)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('infosys_prompt_eng_2026')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2026–2027" onclick="openCertModal('infosys_ethical_ai_2026')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Course Completion Certificate</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">17-Nov-2026</span>
-                                </div>
-                                <h3>Ethical AI</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Infosys Springboard (Infosys Limited)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('infosys_ethical_ai_2026')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2026–2027" onclick="openCertModal('infosys_responsible_ai_2026')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Course Completion Certificate</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">17-Nov-2026</span>
-                                </div>
-                                <h3>Fundamentals of Responsible AI</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Infosys Springboard (Infosys Limited)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('infosys_responsible_ai_2026')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2026–2027" onclick="openCertModal('infosys_intro_ai_2026')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Course Completion Certificate</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">16-Nov-2026</span>
-                                </div>
-                                <h3>Introduction to Artificial Intelligence</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Infosys Springboard (Infosys Limited)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('infosys_intro_ai_2026')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2026–2027" onclick="openCertModal('cert_1796453532612')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Faculty Development Programme (FDP – Online)</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">18-Aug-2026 to 22-Aug-2026 (5 Days)</span>
-                                </div>
-                                <h3>Quantum ML &amp; Deep Learning Using IBM Qiskit</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Department of Information Engineering &amp; Computational Technology, Computer Science and Engineering, and Data Engineering, School of Computing, MVGR College of Engineering (Autonomous), Vizianagaram.</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('cert_1796453532612')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2026–2027" onclick="openCertModal('cert_1796453183235')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">NPTEL-AICTE Faculty Development Programme (SWAYAM – 12 Weeks)</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">July–October 2026</span>
-                                </div>
-                                <h3>Data Structures and Algorithms Design</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> NPTEL, IIT Madras</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('cert_1796453183235')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2026–2027" onclick="openCertModal('nptel_dsa_2026')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">NPTEL Online Certification (SWAYAM – 12 Weeks)</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">July–October 2026 (12 Weeks)</span>
-                                </div>
-                                <h3>Data Structures and Algorithms Design</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Indian Institute of Technology Kanpur (IIT Kanpur) / NPTEL (MoE, Govt. of India)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('nptel_dsa_2026')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2025–2026" onclick="openCertModal('sdg_ai_2026')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">1-Day Faculty Development Programme (FDP)</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">22nd June 2026</span>
-                                </div>
-                                <h3>AI for Sustainable Development Goals (SDGs)</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Pragati Engineering College (Autonomous), Surampalem</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('sdg_ai_2026')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2025–2026" onclick="openCertModal('power_bi_2026')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Hands-On Workshop</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">18th June 2026</span>
-                                </div>
-                                <h3>Hands-On Workshop on Data Visualization &amp; Business Intelligence using Power BI</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> MVGR College of Engineering (Autonomous), Vizianagaram</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('power_bi_2026')">
-                                    <i class="fa-solid fa-file-image"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2025–2026" onclick="openCertModal('ai_manufacturing_2025')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">5-Day Online FDP</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">27th to 31st October 2025</span>
-                                </div>
-                                <h3>Five-Day Online Faculty Development Program on The Role of Artificial Intelligence in Manufacturing Industries</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> MVGR College of Engineering (Autonomous), Vizianagaram</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('ai_manufacturing_2025')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2025–2026" onclick="openCertModal('nvidia_dl_2025')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">NVIDIA International Certification</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">September 24, 2025</span>
-                                </div>
-                                <h3>Certificate of Competency: Fundamentals of Deep Learning</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> NVIDIA Deep Learning Institute</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('nvidia_dl_2025')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2025–2026" onclick="openCertModal('quantum_ai_2025')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">6-Day AICTE ATAL FDP</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">25/08/2025 to 30/08/2025</span>
-                                </div>
-                                <h3>AICTE ATAL Faculty Development Program on Quantum Computing with Artificial Intelligence: Convergence and Applications</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Gayatri Vidya Parishad College for Degree and PG Courses</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('quantum_ai_2025')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2024–2025" onclick="openCertModal('nextgen_ai_2025')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">6-Day AICTE ATAL FDP</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">13–18 January 2025</span>
-                                </div>
-                                <h3>Next-Gen AI: Innovations in Machine Learning, Deep Learning, and Generative Models</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> St. Joseph&#039;s College of Engineering &amp; Technology, Palai</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('nextgen_ai_2025')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2024–2025" onclick="openCertModal('nptel_oop_2025')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">NPTEL-AICTE Faculty Development Programme (12-Week)</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">January – April 2025 (12 Weeks)</span>
-                                </div>
-                                <h3>Fundamentals of Object Oriented Programming</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> IIT Roorkee / NPTEL (MoE, Govt. of India)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('nptel_oop_2025')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2024–2025" onclick="openCertModal('sih_2024')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">National Mentorship Certificate</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">11–12 December 2024</span>
-                                </div>
-                                <h3>Smart India Hackathon (SIH) 2024 - Software Edition</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Ministry of Education Innovation Cell / AICTE</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('sih_2024')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2024–2025" onclick="openCertModal('cyber_sec_2024')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">6-Day AICTE ATAL FDP</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">09–14 December 2024</span>
-                                </div>
-                                <h3>Emerging Techniques in Cyber Security for Building Resilient Network Infrastructure</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Indian Institute of Information Technology, Sri City (IIIT Sri City)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('cyber_sec_2024')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2024–2025" onclick="openCertModal('sttp_cps_2024')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">SERB Sponsored 1-Week STTP</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">08–13 July 2024</span>
-                                </div>
-                                <h3>Intelligent Cyber Physical Systems: Blockchain Recent Trends &amp; Applications</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> MVGR College of Engineering (Autonomous), Department of Data Engineering</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('sttp_cps_2024')">
-                                    <i class="fa-solid fa-file-image"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2023–2024" onclick="openCertModal('macroeconomics_2024')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">edX Verified Certificate</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">22nd April 2024</span>
-                                </div>
-                                <h3>ES105x: Macroeconomics: Theory and Policy</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> IIMBx, Indian Institute of Management Bangalore (edX)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('macroeconomics_2024')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2020–2021" onclick="openCertModal('nba_fdp_2020')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Online Faculty Development Program</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">5th October 2020</span>
-                                </div>
-                                <h3>Faculty Program on NBA Accreditation</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Bharati Vidyapeeth College Of Engineering, Navi Mumbai</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('nba_fdp_2020')">
-                                    <i class="fa-solid fa-file-image"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2020–2021" onclick="openCertModal('java_quiz_2020')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">National Technical Quiz</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">3rd June 2020</span>
-                                </div>
-                                <h3>Online Quiz Contest on JAVA Programming</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> RGM College of Engineering and Technology (RGMCET), Nandyal</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('java_quiz_2020')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2019–2020" onclick="openCertModal('naac_quiz_2020')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">National Technical Quiz</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">26th May 2020</span>
-                                </div>
-                                <h3>National Level Quiz on NAAC Assessment &amp; Accreditation</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> P.V.P.P. College of Engineering, Mumbai</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('naac_quiz_2020')">
-                                    <i class="fa-solid fa-file-image"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2019–2020" onclick="openCertModal('future_tech_2020')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">National Digital Knowledge Series</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">19th May 2020</span>
-                                </div>
-                                <h3>Future Tech 2020 - Global Mega Trends, Technologies &amp; Covid 19 Impacting Sectors</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> ICT Academy (Skycampus)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('future_tech_2020')">
-                                    <i class="fa-solid fa-file-image"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2019–2020" onclick="openCertModal('industry4_2020')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Technical Webinar</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">19th May 2020</span>
-                                </div>
-                                <h3>Webinar on INDUSTRY 4.0</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Sri Eshwar College of Engineering, Coimbatore</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('industry4_2020')">
-                                    <i class="fa-solid fa-file-pdf"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2019–2020" onclick="openCertModal('ensemble_ml_2020')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">Technical Webinar</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">12th May 2020</span>
-                                </div>
-                                <h3>Webinar on Ensemble Learning in Machine Learning</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> CMR Engineering College, Hyderabad in association with WILEY</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('ensemble_ml_2020')">
-                                    <i class="fa-solid fa-file-image"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2019–2020" onclick="openCertModal('covid_ml_2020')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">2-Day National Workshop</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">09th – 10th May 2020</span>
-                                </div>
-                                <h3>2 Days Instructor Led Live Online Workshop On ML &amp; AI Using Covid-19 Virus Data Analysis</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Finland Labs &amp; National Social Summit, IIT Roorkee</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('covid_ml_2020')">
-                                    <i class="fa-solid fa-file-image"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2019–2020" onclick="openCertModal('python_spoken_2020')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">IIT Bombay National Certification</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">5th May 2020</span>
-                                </div>
-                                <h3>Python 3.4.3 Training &amp; Remote Examination</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> Spoken Tutorial Project, IIT Bombay (NMEICT, MHRD, Govt. of India)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('python_spoken_2020')">
-                                    <i class="fa-solid fa-file-image"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
-                                            <div class="cert-card" data-year="2019–2020" onclick="openCertModal('python_fdp_2020')">
-                            <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge atal-cert">6-Day National FDP</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">28th April – 03rd May 2020</span>
-                                </div>
-                                <h3>Online Faculty Development Program on Python Programming</h3>
-                                <p class="cert-issuer"><i class="fa-solid fa-university"></i> JSPM&#039;s Rajarshi Shahu College of Engineering, Pune (Affiliated to SPPU)</p>
-                                <button class="btn-link" style="margin-top:0.6rem; color:var(--accent-cyan); font-family:var(--font-mono); font-size:0.78rem;" onclick="event.stopPropagation(); openCertModal('python_fdp_2020')">
-                                    <i class="fa-solid fa-file-image"></i> View Certificate File <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                            </div>
-                        </div>
+                <div class="filter-buttons">
+                    <button class="filter-pill cert-filter-btn active" data-cert-filter="all">All (31)</button>
+                                            <button class="filter-pill cert-filter-btn" data-cert-filter="2026–2027">2026–2027</button>
+                                            <button class="filter-pill cert-filter-btn" data-cert-filter="2025–2026">2025–2026</button>
+                                            <button class="filter-pill cert-filter-btn" data-cert-filter="2024–2025">2024–2025</button>
+                                            <button class="filter-pill cert-filter-btn" data-cert-filter="2023–2024">2023–2024</button>
+                                            <button class="filter-pill cert-filter-btn" data-cert-filter="2020–2021">2020–2021</button>
+                                            <button class="filter-pill cert-filter-btn" data-cert-filter="2019–2020">2019–2020</button>
                                     </div>
             </div>
+
+            <div class="cards" id="certifications-grid">
+                                    <div class="card cert-card" data-year="2026–2027" onclick="openCertModal('atal_ml_genai_2026')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">6-Day AICTE ATAL FDP</span>
+                                <span class="date-chip">14/12/2026 to 19/12/2026</span>
+                            </div>
+                            <h3 class="cert-title">AICTE ATAL Faculty Development Program on From Machine Learning to Generative AI: Building Skills, Applications and Responsible Adoption</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Amritsar Group of Colleges</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('atal_ml_genai_2026')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2026–2027" onclick="openCertModal('cert_1796453724986')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Faculty Enrichment Program (Virtual Training Program)</span>
+                                <span class="date-chip">18-Nov-2026 TO 21-Nov-2026</span>
+                            </div>
+                            <h3 class="cert-title">FEP – Generative AI &amp; Agentic AI</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Andhra Pradesh State Skill Development Corporation (APSSDC)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('cert_1796453724986')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2026–2027" onclick="openCertModal('infosys_intro_gen_ai_2026')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Course Completion Certificate</span>
+                                <span class="date-chip">17-Nov-2026 (Issued: 18-Nov-2026)</span>
+                            </div>
+                            <h3 class="cert-title">An Introduction to Generative AI</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Infosys Springboard (Infosys Limited)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('infosys_intro_gen_ai_2026')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2026–2027" onclick="openCertModal('infosys_ai_agents_2026')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Course Completion Certificate</span>
+                                <span class="date-chip">17-Nov-2026</span>
+                            </div>
+                            <h3 class="cert-title">AI Agents and Agentic AI for All</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Infosys Springboard (Infosys Limited)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('infosys_ai_agents_2026')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2026–2027" onclick="openCertModal('infosys_prompt_eng_2026')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Course Completion Certificate</span>
+                                <span class="date-chip">17-Nov-2026</span>
+                            </div>
+                            <h3 class="cert-title">Prompt Engineering</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Infosys Springboard (Infosys Limited)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('infosys_prompt_eng_2026')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2026–2027" onclick="openCertModal('infosys_ethical_ai_2026')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Course Completion Certificate</span>
+                                <span class="date-chip">17-Nov-2026</span>
+                            </div>
+                            <h3 class="cert-title">Ethical AI</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Infosys Springboard (Infosys Limited)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('infosys_ethical_ai_2026')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2026–2027" onclick="openCertModal('infosys_responsible_ai_2026')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Course Completion Certificate</span>
+                                <span class="date-chip">17-Nov-2026</span>
+                            </div>
+                            <h3 class="cert-title">Fundamentals of Responsible AI</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Infosys Springboard (Infosys Limited)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('infosys_responsible_ai_2026')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2026–2027" onclick="openCertModal('infosys_intro_ai_2026')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Course Completion Certificate</span>
+                                <span class="date-chip">16-Nov-2026</span>
+                            </div>
+                            <h3 class="cert-title">Introduction to Artificial Intelligence</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Infosys Springboard (Infosys Limited)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('infosys_intro_ai_2026')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2026–2027" onclick="openCertModal('cert_1796453532612')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Faculty Development Programme (FDP – Online)</span>
+                                <span class="date-chip">18-Aug-2026 to 22-Aug-2026 (5 Days)</span>
+                            </div>
+                            <h3 class="cert-title">Quantum ML &amp; Deep Learning Using IBM Qiskit</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Department of Information Engineering &amp; Computational Technology, Computer Science and Engineering, and Data Engineering, School of Computing, MVGR College of Engineering (Autonomous), Vizianagaram.</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('cert_1796453532612')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2026–2027" onclick="openCertModal('cert_1796453183235')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">NPTEL-AICTE Faculty Development Programme (SWAYAM – 12 Weeks)</span>
+                                <span class="date-chip">July–October 2026</span>
+                            </div>
+                            <h3 class="cert-title">Data Structures and Algorithms Design</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> NPTEL, IIT Madras</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('cert_1796453183235')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2026–2027" onclick="openCertModal('nptel_dsa_2026')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">NPTEL Online Certification (SWAYAM – 12 Weeks)</span>
+                                <span class="date-chip">July–October 2026 (12 Weeks)</span>
+                            </div>
+                            <h3 class="cert-title">Data Structures and Algorithms Design</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Indian Institute of Technology Kanpur (IIT Kanpur) / NPTEL (MoE, Govt. of India)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('nptel_dsa_2026')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2025–2026" onclick="openCertModal('sdg_ai_2026')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">1-Day Faculty Development Programme (FDP)</span>
+                                <span class="date-chip">22nd June 2026</span>
+                            </div>
+                            <h3 class="cert-title">AI for Sustainable Development Goals (SDGs)</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Pragati Engineering College (Autonomous), Surampalem</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('sdg_ai_2026')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2025–2026" onclick="openCertModal('power_bi_2026')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Hands-On Workshop</span>
+                                <span class="date-chip">18th June 2026</span>
+                            </div>
+                            <h3 class="cert-title">Hands-On Workshop on Data Visualization &amp; Business Intelligence using Power BI</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> MVGR College of Engineering (Autonomous), Vizianagaram</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('power_bi_2026')">
+                                <i class="fa-solid fa-file-image"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2025–2026" onclick="openCertModal('ai_manufacturing_2025')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">5-Day Online FDP</span>
+                                <span class="date-chip">27th to 31st October 2025</span>
+                            </div>
+                            <h3 class="cert-title">Five-Day Online Faculty Development Program on The Role of Artificial Intelligence in Manufacturing Industries</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> MVGR College of Engineering (Autonomous), Vizianagaram</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('ai_manufacturing_2025')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2025–2026" onclick="openCertModal('nvidia_dl_2025')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">NVIDIA International Certification</span>
+                                <span class="date-chip">September 24, 2025</span>
+                            </div>
+                            <h3 class="cert-title">Certificate of Competency: Fundamentals of Deep Learning</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> NVIDIA Deep Learning Institute</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('nvidia_dl_2025')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2025–2026" onclick="openCertModal('quantum_ai_2025')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">6-Day AICTE ATAL FDP</span>
+                                <span class="date-chip">25/08/2025 to 30/08/2025</span>
+                            </div>
+                            <h3 class="cert-title">AICTE ATAL Faculty Development Program on Quantum Computing with Artificial Intelligence: Convergence and Applications</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Gayatri Vidya Parishad College for Degree and PG Courses</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('quantum_ai_2025')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2024–2025" onclick="openCertModal('nextgen_ai_2025')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">6-Day AICTE ATAL FDP</span>
+                                <span class="date-chip">13–18 January 2025</span>
+                            </div>
+                            <h3 class="cert-title">Next-Gen AI: Innovations in Machine Learning, Deep Learning, and Generative Models</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> St. Joseph&#039;s College of Engineering &amp; Technology, Palai</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('nextgen_ai_2025')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2024–2025" onclick="openCertModal('nptel_oop_2025')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">NPTEL-AICTE Faculty Development Programme (12-Week)</span>
+                                <span class="date-chip">January – April 2025 (12 Weeks)</span>
+                            </div>
+                            <h3 class="cert-title">Fundamentals of Object Oriented Programming</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> IIT Roorkee / NPTEL (MoE, Govt. of India)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('nptel_oop_2025')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2024–2025" onclick="openCertModal('sih_2024')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">National Mentorship Certificate</span>
+                                <span class="date-chip">11–12 December 2024</span>
+                            </div>
+                            <h3 class="cert-title">Smart India Hackathon (SIH) 2024 - Software Edition</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Ministry of Education Innovation Cell / AICTE</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('sih_2024')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2024–2025" onclick="openCertModal('cyber_sec_2024')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">6-Day AICTE ATAL FDP</span>
+                                <span class="date-chip">09–14 December 2024</span>
+                            </div>
+                            <h3 class="cert-title">Emerging Techniques in Cyber Security for Building Resilient Network Infrastructure</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Indian Institute of Information Technology, Sri City (IIIT Sri City)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('cyber_sec_2024')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2024–2025" onclick="openCertModal('sttp_cps_2024')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">SERB Sponsored 1-Week STTP</span>
+                                <span class="date-chip">08–13 July 2024</span>
+                            </div>
+                            <h3 class="cert-title">Intelligent Cyber Physical Systems: Blockchain Recent Trends &amp; Applications</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> MVGR College of Engineering (Autonomous), Department of Data Engineering</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('sttp_cps_2024')">
+                                <i class="fa-solid fa-file-image"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2023–2024" onclick="openCertModal('macroeconomics_2024')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">edX Verified Certificate</span>
+                                <span class="date-chip">22nd April 2024</span>
+                            </div>
+                            <h3 class="cert-title">ES105x: Macroeconomics: Theory and Policy</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> IIMBx, Indian Institute of Management Bangalore (edX)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('macroeconomics_2024')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2020–2021" onclick="openCertModal('nba_fdp_2020')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Online Faculty Development Program</span>
+                                <span class="date-chip">5th October 2020</span>
+                            </div>
+                            <h3 class="cert-title">Faculty Program on NBA Accreditation</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Bharati Vidyapeeth College Of Engineering, Navi Mumbai</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('nba_fdp_2020')">
+                                <i class="fa-solid fa-file-image"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2020–2021" onclick="openCertModal('java_quiz_2020')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">National Technical Quiz</span>
+                                <span class="date-chip">3rd June 2020</span>
+                            </div>
+                            <h3 class="cert-title">Online Quiz Contest on JAVA Programming</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> RGM College of Engineering and Technology (RGMCET), Nandyal</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('java_quiz_2020')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2019–2020" onclick="openCertModal('naac_quiz_2020')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">National Technical Quiz</span>
+                                <span class="date-chip">26th May 2020</span>
+                            </div>
+                            <h3 class="cert-title">National Level Quiz on NAAC Assessment &amp; Accreditation</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> P.V.P.P. College of Engineering, Mumbai</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('naac_quiz_2020')">
+                                <i class="fa-solid fa-file-image"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2019–2020" onclick="openCertModal('future_tech_2020')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">National Digital Knowledge Series</span>
+                                <span class="date-chip">19th May 2020</span>
+                            </div>
+                            <h3 class="cert-title">Future Tech 2020 - Global Mega Trends, Technologies &amp; Covid 19 Impacting Sectors</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> ICT Academy (Skycampus)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('future_tech_2020')">
+                                <i class="fa-solid fa-file-image"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2019–2020" onclick="openCertModal('industry4_2020')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Technical Webinar</span>
+                                <span class="date-chip">19th May 2020</span>
+                            </div>
+                            <h3 class="cert-title">Webinar on INDUSTRY 4.0</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Sri Eshwar College of Engineering, Coimbatore</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('industry4_2020')">
+                                <i class="fa-solid fa-file-pdf"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2019–2020" onclick="openCertModal('ensemble_ml_2020')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">Technical Webinar</span>
+                                <span class="date-chip">12th May 2020</span>
+                            </div>
+                            <h3 class="cert-title">Webinar on Ensemble Learning in Machine Learning</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> CMR Engineering College, Hyderabad in association with WILEY</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('ensemble_ml_2020')">
+                                <i class="fa-solid fa-file-image"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2019–2020" onclick="openCertModal('covid_ml_2020')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">2-Day National Workshop</span>
+                                <span class="date-chip">09th – 10th May 2020</span>
+                            </div>
+                            <h3 class="cert-title">2 Days Instructor Led Live Online Workshop On ML &amp; AI Using Covid-19 Virus Data Analysis</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Finland Labs &amp; National Social Summit, IIT Roorkee</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('covid_ml_2020')">
+                                <i class="fa-solid fa-file-image"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2019–2020" onclick="openCertModal('python_spoken_2020')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">IIT Bombay National Certification</span>
+                                <span class="date-chip">5th May 2020</span>
+                            </div>
+                            <h3 class="cert-title">Python 3.4.3 Training &amp; Remote Examination</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Spoken Tutorial Project, IIT Bombay (NMEICT, MHRD, Govt. of India)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('python_spoken_2020')">
+                                <i class="fa-solid fa-file-image"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                                    <div class="card cert-card" data-year="2019–2020" onclick="openCertModal('python_fdp_2020')">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">6-Day National FDP</span>
+                                <span class="date-chip">28th April – 03rd May 2020</span>
+                            </div>
+                            <h3 class="cert-title">Online Faculty Development Program on Python Programming</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> JSPM&#039;s Rajarshi Shahu College of Engineering, Pune (Affiliated to SPPU)</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-link" onclick="event.stopPropagation(); openCertModal('python_fdp_2020')">
+                                <i class="fa-solid fa-file-image"></i>
+                                View Certificate
+                            </button>
+                        </div>
+                    </div>
+                            </div>
         </section>
 
-        <!-- Institutional Roles Section -->
-        <section class="section" id="committees">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Institutional Roles & Committees<span class="accent-dot">.</span></h2>
-                    <div class="section-line"></div>
+        <!-- Institutional Roles & Committees -->
+        <section id="committees" class="pad">
+            <div class="head">
+                <div>
+                    <span class="tag">07 // Governance &amp; Mentorship</span>
+                    <h2 class="huge">Institutional <em>Roles.</em></h2>
                 </div>
-
-                <div class="committees-grid">
-                                            <div class="committee-card">
-                            <div class="committee-icon"><i class="fa-solid fa-shield-halved"></i></div>
-                            <div class="committee-content">
-                                <h3>Mentor, Smart India Hackathon (SIH 2024)</h3>
-                                <p class="committee-org"><i class="fa-solid fa-building"></i> Ministry of Education Innovation Cell / AICTE</p>
-                                <p class="committee-desc">Guided student innovator teams in developing software prototypes for national challenges in SIH 2024.</p>
-                            </div>
-                        </div>
-                                            <div class="committee-card">
-                            <div class="committee-icon"><i class="fa-solid fa-shield-halved"></i></div>
-                            <div class="committee-content">
-                                <h3>Member, Departmental Academic Committee</h3>
-                                <p class="committee-org"><i class="fa-solid fa-building"></i> Department of Data Engineering, MVGR College of Engineering</p>
-                                <p class="committee-desc">Participates in curriculum revision, outcome-based education (OBE) mapping, and laboratory infrastructure enhancement.</p>
-                            </div>
-                        </div>
-                                            <div class="committee-card">
-                            <div class="committee-icon"><i class="fa-solid fa-shield-halved"></i></div>
-                            <div class="committee-content">
-                                <h3>Mentor, Smart India Hackathon (SIH 2025)</h3>
-                                <p class="committee-org"><i class="fa-solid fa-building"></i> Ministry of Education Innovation Cell / AICTE</p>
-                                <p class="committee-desc">Guided student innovator teams in developing software prototypes for national challenges in SIH 2025.</p>
-                            </div>
-                        </div>
-                                    </div>
+                <p>National hackathon mentorship and departmental academic governance contributions.</p>
             </div>
+
+            <div class="cards big">
+                                    <div class="card">
+                        <div class="exp-meta">
+                            <span class="card-index" style="margin:0;">National Mentorship</span>
+                            <span class="badge-chip">2024</span>
+                        </div>
+                        <h3>Mentor, Smart India Hackathon (SIH 2024)</h3>
+                        <p class="exp-org" style="font-size:15px;"><i class="fa-solid fa-building" style="color:var(--red-soft);"></i> Ministry of Education Innovation Cell / AICTE</p>
+                        <p>Guided student innovator teams in developing software prototypes for national challenges in SIH 2024.</p>
+                    </div>
+                                    <div class="card">
+                        <div class="exp-meta">
+                            <span class="card-index" style="margin:0;">Academic Governance</span>
+                            <span class="badge-chip">2020 – Present</span>
+                        </div>
+                        <h3>Member, Departmental Academic Committee</h3>
+                        <p class="exp-org" style="font-size:15px;"><i class="fa-solid fa-building" style="color:var(--red-soft);"></i> Department of Data Engineering, MVGR College of Engineering</p>
+                        <p>Participates in curriculum revision, outcome-based education (OBE) mapping, and laboratory infrastructure enhancement.</p>
+                    </div>
+                                    <div class="card">
+                        <div class="exp-meta">
+                            <span class="card-index" style="margin:0;">National Mentorship</span>
+                            <span class="badge-chip">2025</span>
+                        </div>
+                        <h3>Mentor, Smart India Hackathon (SIH 2025)</h3>
+                        <p class="exp-org" style="font-size:15px;"><i class="fa-solid fa-building" style="color:var(--red-soft);"></i> Ministry of Education Innovation Cell / AICTE</p>
+                        <p>Guided student innovator teams in developing software prototypes for national challenges in SIH 2025.</p>
+                    </div>
+                            </div>
         </section>
 
-        <!-- Professional Memberships Module Section -->
-        <section class="section section-alt" id="memberships">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Professional Memberships<span class="accent-dot">.</span></h2>
-                    <div class="section-line"></div>
+        <!-- Professional Memberships -->
+        <section id="memberships" class="pad">
+            <div class="head">
+                <div>
+                    <span class="tag">08 // Societies &amp; Councils</span>
+                    <h2 class="huge">Professional <em>Bodies.</em></h2>
                 </div>
+                <p>Active national and international technical society memberships.</p>
+            </div>
 
-                <div class="research-toolbar" style="margin-bottom: 2rem;">
-                    <div class="search-box">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                        <input type="text" id="mem-search" placeholder="Search memberships, societies, councils...">
-                    </div>
-                    <div class="filter-buttons">
-                        <button class="mem-filter-btn active" data-mem-filter="all">All (5)</button>
-                        <button class="mem-filter-btn" data-mem-filter="National">National</button>
-                        <button class="mem-filter-btn" data-mem-filter="International">International</button>
-                    </div>
+            <div class="toolbar">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="mem-search" placeholder="Search memberships, societies, councils...">
                 </div>
+                <div class="filter-buttons">
+                    <button class="filter-pill mem-filter-btn active" data-mem-filter="all">All (5)</button>
+                    <button class="filter-pill mem-filter-btn" data-mem-filter="National">National</button>
+                    <button class="filter-pill mem-filter-btn" data-mem-filter="International">International</button>
+                </div>
+            </div>
 
-                <div class="certifications-grid" id="memberships-grid">
-                                            <div class="cert-card mem-card" data-category="National">
-                            <div class="cert-icon" style="background: rgba(0, 240, 255, 0.1); color: var(--accent-cyan); border-color: rgba(0, 240, 255, 0.3);">
-                                <i class="fa-solid fa-id-card"></i>
+            <div class="cards" id="memberships-grid">
+                                    <div class="card mem-card" data-category="National">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">National</span>
+                                <span class="date-chip">Individual Member / 20/Aug/202</span>
                             </div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge nptel-cert">National</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">Individual Member / 20/Aug/202</span>
-                                </div>
-                                <h3 style="color: #fff; font-size: 1.05rem; margin-bottom: 0.3rem;">Computer Society of India (CSI)</h3>
-                                <p class="cert-issuer" style="margin-bottom: 0.4rem;"><i class="fa-solid fa-building-columns"></i> Computer Society of India (CSI)</p>
-                                <p style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-amber); margin-bottom: 0.5rem;">
-                                    <i class="fa-solid fa-hashtag"></i> Member ID: 5081260041                                </p>
-                                <p class="cert-desc" style="font-size: 0.83rem; color: var(--text-muted); line-height: 1.4;">Professional body member participating in IT research activities, workshops, and computer science education advancement.</p>
-                            </div>
+                            <h3 class="cert-title">Computer Society of India (CSI)</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Computer Society of India (CSI)</p>
+                            <p class="pub-doi"><i class="fa-solid fa-hashtag"></i> Member ID: 5081260041</p>
                         </div>
-                                            <div class="cert-card mem-card" data-category="International">
-                            <div class="cert-icon" style="background: rgba(0, 240, 255, 0.1); color: var(--accent-cyan); border-color: rgba(0, 240, 255, 0.3);">
-                                <i class="fa-solid fa-globe"></i>
+                        <p style="margin-top:12px; font-size:14.5px;">Professional body member participating in IT research activities, workshops, and computer science education advancement.</p>
+                    </div>
+                                    <div class="card mem-card" data-category="International">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">International</span>
+                                <span class="date-chip">Life Member</span>
                             </div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge nptel-cert">International</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">Life Member</span>
-                                </div>
-                                <h3 style="color: #fff; font-size: 1.05rem; margin-bottom: 0.3rem;">International Association of Engineers (IAENG)</h3>
-                                <p class="cert-issuer" style="margin-bottom: 0.4rem;"><i class="fa-solid fa-building-columns"></i> International Association of Engineers (IAENG)</p>
-                                <p style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-amber); margin-bottom: 0.5rem;">
-                                    <i class="fa-solid fa-hashtag"></i> Member ID: IAENG-318492                                </p>
-                                <p class="cert-desc" style="font-size: 0.83rem; color: var(--text-muted); line-height: 1.4;">International member contributing to engineering research, conferences, and interdisciplinary technology publications.</p>
-                            </div>
+                            <h3 class="cert-title">International Association of Engineers (IAENG)</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> International Association of Engineers (IAENG)</p>
+                            <p class="pub-doi"><i class="fa-solid fa-hashtag"></i> Member ID: IAENG-318492</p>
                         </div>
-                                            <div class="cert-card mem-card" data-category="International">
-                            <div class="cert-icon" style="background: rgba(0, 240, 255, 0.1); color: var(--accent-cyan); border-color: rgba(0, 240, 255, 0.3);">
-                                <i class="fa-solid fa-globe"></i>
+                        <p style="margin-top:12px; font-size:14.5px;">International member contributing to engineering research, conferences, and interdisciplinary technology publications.</p>
+                    </div>
+                                    <div class="card mem-card" data-category="International">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">International</span>
+                                <span class="date-chip">Senior Member</span>
                             </div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge nptel-cert">International</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">Senior Member</span>
-                                </div>
-                                <h3 style="color: #fff; font-size: 1.05rem; margin-bottom: 0.3rem;">Institute of Research Engineers and Doctors (IRED)</h3>
-                                <p class="cert-issuer" style="margin-bottom: 0.4rem;"><i class="fa-solid fa-building-columns"></i> Institute of Research Engineers and Doctors (IRED)</p>
-                                <p style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-amber); margin-bottom: 0.5rem;">
-                                    <i class="fa-solid fa-hashtag"></i> Senior Member ID: IRED-8924                                </p>
-                                <p class="cert-desc" style="font-size: 0.83rem; color: var(--text-muted); line-height: 1.4;">Senior member participating in international engineering research networks, peer reviews, and technical conferences.</p>
-                            </div>
+                            <h3 class="cert-title">Institute of Research Engineers and Doctors (IRED)</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Institute of Research Engineers and Doctors (IRED)</p>
+                            <p class="pub-doi"><i class="fa-solid fa-hashtag"></i> Senior Member ID: IRED-8924</p>
                         </div>
-                                            <div class="cert-card mem-card" data-category="National">
-                            <div class="cert-icon" style="background: rgba(0, 240, 255, 0.1); color: var(--accent-cyan); border-color: rgba(0, 240, 255, 0.3);">
-                                <i class="fa-solid fa-id-card"></i>
+                        <p style="margin-top:12px; font-size:14.5px;">Senior member participating in international engineering research networks, peer reviews, and technical conferences.</p>
+                    </div>
+                                    <div class="card mem-card" data-category="National">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">National</span>
+                                <span class="date-chip">Life Member</span>
                             </div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge nptel-cert">National</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">Life Member</span>
-                                </div>
-                                <h3 style="color: #fff; font-size: 1.05rem; margin-bottom: 0.3rem;">Indian Society for Technical Education (ISTE)</h3>
-                                <p class="cert-issuer" style="margin-bottom: 0.4rem;"><i class="fa-solid fa-building-columns"></i> Indian Society for Technical Education (ISTE)</p>
-                                <p style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-amber); margin-bottom: 0.5rem;">
-                                    <i class="fa-solid fa-hashtag"></i> Life Member ID: LM-ISTE-9842                                </p>
-                                <p class="cert-desc" style="font-size: 0.83rem; color: var(--text-muted); line-height: 1.4;">Life member dedicated to technical education quality improvement, faculty training, and academic excellence.</p>
-                            </div>
+                            <h3 class="cert-title">Indian Society for Technical Education (ISTE)</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> Indian Society for Technical Education (ISTE)</p>
+                            <p class="pub-doi"><i class="fa-solid fa-hashtag"></i> Life Member ID: LM-ISTE-9842</p>
                         </div>
-                                            <div class="cert-card mem-card" data-category="International">
-                            <div class="cert-icon" style="background: rgba(0, 240, 255, 0.1); color: var(--accent-cyan); border-color: rgba(0, 240, 255, 0.3);">
-                                <i class="fa-solid fa-globe"></i>
+                        <p style="margin-top:12px; font-size:14.5px;">Life member dedicated to technical education quality improvement, faculty training, and academic excellence.</p>
+                    </div>
+                                    <div class="card mem-card" data-category="International">
+                        <div>
+                            <div class="cert-header">
+                                <span class="badge-chip">International</span>
+                                <span class="date-chip">Member</span>
                             </div>
-                            <div class="cert-content">
-                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.4rem;">
-                                    <span class="cert-badge nptel-cert">International</span>
-                                    <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--accent-cyan); font-weight:700;">Member</span>
-                                </div>
-                                <h3 style="color: #fff; font-size: 1.05rem; margin-bottom: 0.3rem;">ABCD Index Chapters</h3>
-                                <p class="cert-issuer" style="margin-bottom: 0.4rem;"><i class="fa-solid fa-building-columns"></i> ABCD Index Portal</p>
-                                <p style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-amber); margin-bottom: 0.5rem;">
-                                    <i class="fa-solid fa-hashtag"></i> Member ID: ABCD-5211                                </p>
-                                <p class="cert-desc" style="font-size: 0.83rem; color: var(--text-muted); line-height: 1.4;">Registered chapter member involved in scholarly journal indexing and peer review verification.</p>
-                            </div>
+                            <h3 class="cert-title">ABCD Index Chapters</h3>
+                            <p class="cert-issuer"><i class="fa-solid fa-building-columns" style="color:var(--red-soft);"></i> ABCD Index Portal</p>
+                            <p class="pub-doi"><i class="fa-solid fa-hashtag"></i> Member ID: ABCD-5211</p>
                         </div>
-                                    </div>
+                        <p style="margin-top:12px; font-size:14.5px;">Registered chapter member involved in scholarly journal indexing and peer review verification.</p>
+                    </div>
+                            </div>
+        </section>
+
+        <!-- Ticker Strip -->
+        <section class="strip" aria-hidden="true">
+            <div class="marquee">
+                <ul>
+                                            <li>Python</li>
+                                            <li>Java</li>
+                                            <li>C/C++</li>
+                                            <li>TensorFlow</li>
+                                            <li>OpenCV</li>
+                                            <li>Power BI</li>
+                                            <li>HTML5</li>
+                                            <li>CSS3</li>
+                                            <li>JavaScript</li>
+                                            <li>React JS</li>
+                                            <li>Node JS</li>
+                                            <li>SQL / BigData</li>
+                                            <li>Machine Learning</li>
+                                            <li>Deep Learning</li>
+                                            <li>Data Engineering</li>
+                                            <li>Blockchain Security</li>
+                                    </ul>
+                <ul>
+                                            <li>Python</li>
+                                            <li>Java</li>
+                                            <li>C/C++</li>
+                                            <li>TensorFlow</li>
+                                            <li>OpenCV</li>
+                                            <li>Power BI</li>
+                                            <li>HTML5</li>
+                                            <li>CSS3</li>
+                                            <li>JavaScript</li>
+                                            <li>React JS</li>
+                                            <li>Node JS</li>
+                                            <li>SQL / BigData</li>
+                                            <li>Machine Learning</li>
+                                            <li>Deep Learning</li>
+                                            <li>Data Engineering</li>
+                                            <li>Blockchain Security</li>
+                                    </ul>
             </div>
         </section>
 
         <!-- Contact Section -->
-        <section class="section section-alt" id="contact">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Get In Touch<span class="accent-dot">.</span></h2>
-                    <div class="section-line"></div>
-                </div>
+        <section id="contact" class="pad two">
+            <div>
+                <span class="tag">09 // Connect</span>
+                <h2 class="huge" style="margin-bottom:20px;">Get In <em>Touch.</em></h2>
+                <p style="color:var(--soft); font-size:17px;">
+                    Open to academic inquiries, collaborative research in AI &amp; Data Engineering, workshops, and student mentorship.
+                </p>
 
-                <div class="contact-grid">
-                    <div class="contact-info-card">
-                        <h3>Let's Connect & Collaborate</h3>
-                        <p>Feel free to reach out for academic inquiries, research collaborations, student guidance, or technical discussions.</p>
-                        
-                        <div class="info-items-list">
-                            <div class="info-item">
-                                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
-                                <div>
-                                    <span class="info-label">Email Address</span>
-                                    <a href="mailto:manikantavella48@gmail.com" class="info-value">manikantavella48@gmail.com</a>
-                                </div>
-                            </div>
-
-                            <div class="info-item">
-                                <div class="info-icon" style="background:rgba(37,211,102,0.12); border:1px solid rgba(37,211,102,0.3);"><i class="fa-brands fa-whatsapp" style="color:#25D366;"></i></div>
-                                <div>
-                                    <span class="info-label">Phone / WhatsApp</span>
-                                    <a href="https://wa.me/918978970366" target="_blank" rel="noopener noreferrer" class="info-value" title="Chat on WhatsApp">
-                                        +91 8978970366 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.7rem; color:var(--accent-cyan);"></i>
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div class="info-item">
-                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
-                                <div>
-                                    <span class="info-label">Campus Address</span>
-                                    <span class="info-value">Department of Data Engineering, MVGR College of Engineering (A), Vizianagaram - 535005, AP, India</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="social-bar">
-                            <a href="https://scholar.google.com/citations?user=JW8H408AAAAJ" target="_blank" title="Google Scholar" class="social-icon"><i class="fa-solid fa-graduation-cap"></i></a>
-                            <a href="https://www.webofscience.com/wos/author/record/QLV-3474-2026" target="_blank" title="ResearchGate" class="social-icon"><i class="fa-brands fa-researchgate"></i></a>
-                            <a href="https://www.linkedin.com/" target="_blank" title="LinkedIn" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
-                            <a href="https://github.com/" target="_blank" title="GitHub" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                <div class="contact-list">
+                    <div class="card contact-item">
+                        <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <span class="c-label">Email</span>
+                            <a href="mailto:manikantavella48@gmail.com" class="c-val">manikantavella48@gmail.com</a>
                         </div>
                     </div>
 
-                    <div class="contact-form-card">
-                        <form id="contact-form" onsubmit="handleContactSubmit(event)">
-                            <div class="form-group">
-                                <label for="form-name">Full Name *</label>
-                                <input type="text" id="form-name" required placeholder="Dr. / Mr. / Ms. Name">
-                            </div>
+                    <div class="card contact-item">
+                        <div class="c-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div>
+                            <span class="c-label">Phone / WhatsApp</span>
+                            <a href="https://wa.me/918978970366" target="_blank" rel="noopener noreferrer" class="c-val">
+                                +91 8978970366                            </a>
+                        </div>
+                    </div>
 
-                            <div class="form-group">
-                                <label for="form-email">Email Address *</label>
-                                <input type="email" id="form-email" required placeholder="your.email@institution.edu">
-                            </div>
-
-                            <div class="form-group">
-                                <label for="form-subject">Subject</label>
-                                <input type="text" id="form-subject" placeholder="Research Collaboration / Query">
-                            </div>
-
-                            <div class="form-group">
-                                <label for="form-message">Message *</label>
-                                <textarea id="form-message" rows="5" required placeholder="Write your message here..."></textarea>
-                            </div>
-
-                            <button type="submit" class="btn btn-primary btn-block">
-                                <i class="fa-solid fa-paper-plane"></i> SEND MESSAGE
-                            </button>
-                        </form>
+                    <div class="card contact-item">
+                        <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <span class="c-label">Campus Address</span>
+                            <span class="c-val">Department of Data Engineering, MVGR College of Engineering (A), Vizianagaram - 535005, AP, India</span>
+                        </div>
                     </div>
                 </div>
+
+                <div class="orbs">
+                    <a href="https://scholar.google.com/citations?user=JW8H408AAAAJ" target="_blank" rel="noopener noreferrer" class="orb"><i class="fa-solid fa-graduation-cap"></i> Scholar</a>
+                    <a href="https://www.webofscience.com/wos/author/record/QLV-3474-2026" target="_blank" rel="noopener noreferrer" class="orb"><i class="fa-solid fa-flask"></i> Web of Science</a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="orb"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="orb"><i class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </div>
+
+            <div class="card contact-form-card" data-build="Message">
+                <span class="card-index">Send a direct message</span>
+                <form id="contact-form" class="form-grid" onsubmit="handleContactSubmit(event)">
+                    <div class="form-group">
+                        <label for="form-name">Full Name *</label>
+                        <input type="text" id="form-name" required placeholder="Dr. / Mr. / Ms. Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="form-email">Email Address *</label>
+                        <input type="email" id="form-email" required placeholder="your.email@institution.edu">
+                    </div>
+                    <div class="form-group">
+                        <label for="form-subject">Subject</label>
+                        <input type="text" id="form-subject" placeholder="Research Collaboration / Query">
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message">Message *</label>
+                        <textarea id="form-message" rows="5" required placeholder="Write your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn">
+                        <i class="fa-solid fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
             </div>
         </section>
     </main>
 
-    <!-- Modal for Publication Details -->
+    <!-- Publication Details Modal -->
     <div class="modal" id="paper-modal">
         <div class="modal-content">
-            <button class="modal-close" onclick="closePaperModal()">&times;</button>
-            <div class="modal-header" id="modal-header">
-                <!-- Dynamic Content -->
-            </div>
-            <div class="modal-body" id="modal-body">
-                <!-- Dynamic Content -->
-            </div>
+            <button class="modal-close" onclick="closePaperModal()" aria-label="Close modal">&times;</button>
+            <div class="modal-header" id="modal-header"></div>
+            <div class="modal-body" id="modal-body"></div>
         </div>
     </div>
 
-    <!-- Modal for Certificate Document Viewer -->
+    <!-- Certificate Viewer Modal -->
     <div class="modal" id="cert-modal">
-        <div class="modal-content" style="max-width: 900px; width: 94%; max-height: 90vh; overflow-y: auto;">
-            <button class="modal-close" onclick="closeCertModal()">&times;</button>
-            <div class="modal-header" id="cert-modal-header">
-                <!-- Dynamic Content -->
-            </div>
-            <div class="modal-body" id="cert-modal-body">
-                <!-- Dynamic Content -->
-            </div>
+        <div class="modal-content" style="max-width: 900px;">
+            <button class="modal-close" onclick="closeCertModal()" aria-label="Close modal">&times;</button>
+            <div class="modal-header" id="cert-modal-header"></div>
+            <div class="modal-body" id="cert-modal-body"></div>
         </div>
     </div>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-container">
-            <div class="footer-left">
-               <!--  <a href="#hero" class="footer-brand">&gt; VM.DEV</a> -->
-				<a href="#hero" class="footer-brand">&gt; Vella Manikanta</a>
-                <p>Assistant Professor · MVGR College of Engineering (Autonomous) · Vizianagaram, AP, India</p>
-            </div>
-            
-            <div class="footer-center">
-                <div class="visitor-counter">
-                    <i class="fa-solid fa-eye"></i> <span id="visitor-count">1,028</span> views
-                </div>
-                <p class="copyright">&copy; <span id="current-year">2026</span> Vella Manikanta. All rights reserved.</p>
-            </div>
-
-            <div class="footer-right">
-                <button class="back-to-top" onclick="scrollToTop()" title="Back to Top">
-                    <i class="fa-solid fa-arrow-up"></i> TOP
-                </button>
-            </div>
+    <footer class="site-footer">
+        <div class="footer-mega" aria-hidden="true">Vella Manikanta</div>
+        <div class="footer-bar">
+            <span>&copy; <span id="current-year">2026</span> Vella Manikanta · Vizianagaram, <span id="live-ist-time">--:--:-- IST</span></span>
+            <a href="#home" class="btn line" style="min-height:40px; padding:0 18px; font-size:13px;">
+                <i class="fa-solid fa-arrow-up"></i> Back to top
+            </a>
         </div>
     </footer>
 
-    <!-- Contact Form Handler JS -->
     <script>
         async function handleContactSubmit(event) {
             event.preventDefault();
@@ -1382,8 +1383,6 @@
             }
         }
     </script>
-
-    <!-- JavaScript (Original Interactive Script) -->
     <script src="script.js"></script>
 </body>
 </html>
