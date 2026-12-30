@@ -121,7 +121,7 @@ $acadId = $about['academic_identity'] ?? [
                 </div>
                 <p class="role" data-build="Role"><?php echo htmlspecialchars($about['title'] ?? 'Assistant Professor'); ?> · Data Engineering</p>
                 <p class="hero-bio" data-build="Intro">
-                    <?php echo htmlspecialchars($about['tagline'] ?? 'Specializing in Machine Learning, Deep Learning, Image Processing, Map-Reduce & Blockchain Data Security.'); ?>
+                    <?php echo htmlspecialchars($about['tagline'] ?? 'Academician with 8+ years of teaching excellence in Computer Science and Data Engineering.'); ?>
                 </p>
                 <div class="row" data-build="Buttons">
                     <a class="btn" href="#research">Explore Research</a>
