@@ -129,8 +129,8 @@ $acadId = $about['academic_identity'] ?? [
                         <span>What I do</span>
                         <span><?php echo htmlspecialchars($about['location'] ?? 'Vizianagaram, India'); ?></span>
                     </div>
-                    <h2>Turning data &amp; AI into research that matters</h2>
-                    <p><?php echo htmlspecialchars($about['college'] ?? 'MVGR College of Engineering (Autonomous)'); ?> · Teaching, mentoring &amp; publishing.</p>
+                    <h2>Academician, SIH Mentor &amp; Technology Educator</h2>
+                    <p><?php echo htmlspecialchars($about['stats']['experience_years'] ?? 8); ?>+ years teaching Computer Science, Data Engineering &amp; Web Technologies at MVGR(A), with <?php echo count($research); ?>+ publications in Springer &amp; AIP.</p>
                 </div>
                 <div class="card stat" data-build="Stat 1">
                     <b><?php echo htmlspecialchars($about['stats']['experience_years'] ?? 8); ?>+</b>
