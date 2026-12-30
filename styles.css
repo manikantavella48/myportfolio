@@ -405,11 +405,11 @@ nav.pill-nav a.nav-link.on {
 
 .title {
     position: absolute;
-    top: 8.5vh;
+    top: 9vh;
     left: 50%;
     translate: -50% 0;
     white-space: nowrap;
-    font-size: min(23vw, 52vh);
+    font-size: min(20vw, 48vh);
     line-height: 1;
     letter-spacing: -0.01em;
     transform: skewX(-7deg);
@@ -458,8 +458,8 @@ nav.pill-nav a.nav-link.on {
 .left {
     position: absolute;
     left: var(--g);
-    top: 31%;
-    width: min(370px, 28vw);
+    top: 29%;
+    width: min(355px, 26vw);
     z-index: 5;
 }
 
@@ -495,8 +495,8 @@ nav.pill-nav a.nav-link.on {
 .right {
     position: absolute;
     right: var(--g);
-    bottom: 100px;
-    width: min(410px, 30vw);
+    bottom: 92px;
+    width: min(388px, 28vw);
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 10px;
@@ -510,7 +510,8 @@ nav.pill-nav a.nav-link.on {
 .right .card .card-top {
     display: flex;
     justify-content: space-between;
-    gap: 8px;
+    flex-wrap: wrap;
+    gap: 6px 12px;
     margin-bottom: 10px;
     font: 600 12px/1.4 var(--font-mono);
     letter-spacing: 0.14em;

@@ -101,12 +101,12 @@ function initCrewOverlay() {
     window.addEventListener("resize", resize);
 
     const crew = [
-        { name: "Faculty", color: "#8b5cf6", x: 0.14, y: 0.28, tx: 0.22, ty: 0.36, box: '[data-build="Name"]' },
-        { name: "Data", color: "#3b82f6", x: 0.45, y: 0.18, tx: 0.52, ty: 0.24, box: '[data-build="Title"]' },
-        { name: "ML", color: "#10b981", x: 0.18, y: 0.72, tx: 0.26, ty: 0.64, box: '[data-build="Buttons"]' },
-        { name: "Research", color: "#ec4899", x: 0.55, y: 0.62, tx: 0.49, ty: 0.52, box: null },
-        { name: "Trainer", color: "#f97316", x: 0.84, y: 0.54, tx: 0.78, ty: 0.60, box: '[data-build="Focus"]' },
-        { name: "Model", color: "#eab308", x: 0.76, y: 0.82, tx: 0.72, ty: 0.76, box: '[data-build="Stat 1"]' }
+        { name: "Faculty", color: "#8b5cf6", x: 0.12, y: 0.24, tx: 0.24, ty: 0.34, box: '[data-build="Name"]' },
+        { name: "Data", color: "#3b82f6", x: 0.22, y: 0.16, tx: 0.31, ty: 0.20, box: null },
+        { name: "ML", color: "#10b981", x: 0.14, y: 0.72, tx: 0.26, ty: 0.65, box: '[data-build="Buttons"]' },
+        { name: "Research", color: "#ec4899", x: 0.74, y: 0.18, tx: 0.69, ty: 0.24, box: null },
+        { name: "Trainer", color: "#f97316", x: 0.88, y: 0.54, tx: 0.83, ty: 0.59, box: '[data-build="Focus"]' },
+        { name: "Model", color: "#eab308", x: 0.82, y: 0.82, tx: 0.76, ty: 0.77, box: '[data-build="Stat 1"]' }
     ];
 
     crew.forEach(c => {
@@ -115,7 +115,6 @@ function initCrewOverlay() {
     });
 
     const startTime = performance.now();
-    const activeDuration = 6500;
 
     function drawCursor(x, y, label, color, alpha) {
         ctx.save();
@@ -181,31 +180,27 @@ function initCrewOverlay() {
 
     function frame(now) {
         const elapsed = now - startTime;
-        if (elapsed > activeDuration || window.scrollY > height * 0.65) {
-            ctx.clearRect(0, 0, width, height);
-            return;
-        }
-
         ctx.clearRect(0, 0, width, height);
 
-        const fadeOut = elapsed > activeDuration - 1400
-            ? Math.max(0, (activeDuration - elapsed) / 1400)
-            : Math.min(1, elapsed / 400);
+        const fadeIn = Math.min(1, elapsed / 400);
+        const onHero = window.scrollY < height * 0.55;
+        const cursorAlpha = onHero ? fadeIn : fadeIn * 0.72;
 
         crew.forEach((c, i) => {
-            const t = elapsed * 0.0014 + i * 1.3;
-            const targetX = (c.tx + Math.sin(t) * 0.035) * width;
-            const targetY = (c.ty + Math.cos(t * 1.15) * 0.03) * height;
-            c.px += (targetX - c.px) * 0.05;
-            c.py += (targetY - c.py) * 0.05;
+            const t = elapsed * 0.0012 + i * 1.35;
+            const scrollShift = Math.sin(window.scrollY * 0.004 + i) * 0.025;
+            const targetX = (c.tx + Math.sin(t) * 0.032) * width;
+            const targetY = (c.ty + Math.cos(t * 1.12) * 0.028 + scrollShift) * height;
+            c.px += (targetX - c.px) * 0.045;
+            c.py += (targetY - c.py) * 0.045;
 
-            if (c.box && elapsed < 3600) {
+            if (onHero && c.box && elapsed < 4200) {
                 const el = document.querySelector(c.box);
-                const boxFade = elapsed < 2600 ? fadeOut : Math.max(0, (3600 - elapsed) / 1000);
+                const boxFade = elapsed < 3000 ? fadeIn : Math.max(0, (4200 - elapsed) / 1200);
                 drawWireframe(el, "rgba(255, 255, 255, 0.7)", boxFade);
             }
 
-            drawCursor(c.px, c.py, c.name, c.color, fadeOut);
+            drawCursor(c.px, c.py, c.name, c.color, cursorAlpha);
         });
 
         requestAnimationFrame(frame);
