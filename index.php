@@ -12,6 +12,7 @@ $skills = $portfolioData['skills'] ?? [];
 $research = $portfolioData['research'] ?? [];
 $education = $portfolioData['education'] ?? [];
 $certifications = $portfolioData['certifications'] ?? [];
+$achievements = $portfolioData['achievements'] ?? [];
 $roles = $portfolioData['roles'] ?? [];
 $memberships = $portfolioData['memberships'] ?? [];
 $contact = $portfolioData['contact'] ?? [];
@@ -64,7 +65,7 @@ $acadId = $about['academic_identity'] ?? [
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <!-- Theme Stylesheet -->
-    <link rel="stylesheet" href="styles.css?v=2">
+    <link rel="stylesheet" href="styles.css?v=3">
 
     <!-- Inject dynamic JS data for Modals -->
     <script>
@@ -83,6 +84,7 @@ $acadId = $about['academic_identity'] ?? [
         <div class="nav-items" id="nav-items">
             <a href="#home" class="nav-link on">Home</a>
             <a href="#about" class="nav-link">About</a>
+            <a href="#achievements" class="nav-link">Achievements</a>
             <a href="#experience" class="nav-link">Experience</a>
             <a href="#research" class="nav-link">Research</a>
             <a href="#skills" class="nav-link">Skills</a>
@@ -255,6 +257,51 @@ $acadId = $about['academic_identity'] ?? [
                 </div>
             </div>
         </section>
+
+        <!-- New Academic Achievement Module Section -->
+        <?php if (!empty($achievements)): ?>
+        <section id="achievements" class="pad">
+            <div class="head">
+                <div>
+                    <span class="tag">02 // New Academic Achievement</span>
+                    <h2 class="huge">Academic <em>Milestones.</em></h2>
+                </div>
+                <p>Latest doctoral admission and academic advancement milestones.</p>
+            </div>
+
+            <div class="cards <?php echo count($achievements) === 1 ? '' : 'two-col'; ?>" style="<?php echo count($achievements) === 1 ? 'grid-template-columns: minmax(0, 1fr);' : ''; ?>">
+                <?php foreach ($achievements as $ach): ?>
+                    <div class="card achievement-card" data-build="Achievement">
+                        <?php if (!empty($ach['badge'])): ?>
+                            <span class="achievement-badge"><?php echo htmlspecialchars($ach['badge']); ?></span>
+                        <?php endif; ?>
+                        <h3 class="achievement-title"><?php echo htmlspecialchars($ach['title']); ?></h3>
+                        <p class="achievement-inst">
+                            <i class="fa-solid fa-building-columns"></i>
+                            <?php echo htmlspecialchars($ach['institution']); ?>
+                        </p>
+                        <ul class="achievement-meta">
+                            <?php if (!empty($ach['department'])): ?>
+                                <li><span><strong>Department:</strong> <?php echo htmlspecialchars($ach['department']); ?></span></li>
+                            <?php endif; ?>
+                            <?php if (!empty($ach['school'])): ?>
+                                <li><span><strong>School:</strong> <?php echo htmlspecialchars($ach['school']); ?></span></li>
+                            <?php endif; ?>
+                            <?php if (!empty($ach['admission'])): ?>
+                                <li><span><strong>Admission:</strong> <?php echo htmlspecialchars($ach['admission']); ?></span></li>
+                            <?php endif; ?>
+                            <?php if (!empty($ach['academic_year'])): ?>
+                                <li><span><strong>Academic Year:</strong> <?php echo htmlspecialchars($ach['academic_year']); ?></span></li>
+                            <?php endif; ?>
+                            <?php if (!empty($ach['admission_date'])): ?>
+                                <li><span><strong>Admission Date:</strong> <?php echo htmlspecialchars($ach['admission_date']); ?></span></li>
+                            <?php endif; ?>
+                        </ul>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+        </section>
+        <?php endif; ?>
 
         <!-- Experience Section -->
         <section id="experience" class="pad">

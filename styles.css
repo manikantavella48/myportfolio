@@ -961,6 +961,88 @@ dl.bio-dl dd {
     line-height: 1.45;
 }
 
+/* Academic Achievements Module */
+.achievement-card {
+    padding: 30px;
+    border-color: rgba(255, 42, 35, 0.35);
+    background: linear-gradient(145deg, rgba(28, 12, 14, 0.92), rgba(15, 7, 8, 0.9));
+}
+
+.achievement-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 13px;
+    border-radius: 99px;
+    font: 700 12px var(--font-mono);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    background: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(16, 185, 129, 0.45);
+    color: #34d399;
+    margin-bottom: 16px;
+}
+
+.achievement-badge::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #34d399;
+    box-shadow: 0 0 8px #34d399;
+}
+
+.achievement-title {
+    font-family: var(--font-display);
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.05;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 8px;
+}
+
+.achievement-inst {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--red-soft);
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.achievement-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 22px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+}
+
+.achievement-meta li {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    font-size: 15px;
+    color: var(--soft);
+}
+
+.achievement-meta li::before {
+    content: "•";
+    color: var(--red);
+    font-weight: 700;
+}
+
+.achievement-meta li strong {
+    color: var(--ink);
+}
+
+@media (max-width: 720px) {
+    .achievement-meta {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Contact Section */
 .contact-list {
     display: grid;

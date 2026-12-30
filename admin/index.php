@@ -495,6 +495,11 @@ if (empty($_SESSION['admin_logged_in'])) {
                     <i class="fa-solid fa-id-card"></i> 9. Memberships
                 </a>
             </li>
+            <li class="nav-item">
+                <a class="nav-link" onclick="showTab('achievements', this)">
+                    <i class="fa-solid fa-trophy"></i> 10. Achievements
+                </a>
+            </li>
             <li class="nav-item" style="margin-top: 1rem; border-top: 1px dashed var(--border-color); padding-top: 1rem;">
                 <a class="nav-link" onclick="showTab('settings', this)">
                     <i class="fa-solid fa-key"></i> Change Password
@@ -860,6 +865,29 @@ if (empty($_SESSION['admin_logged_in'])) {
             </div>
         </div>
 
+        <!-- 10. ACADEMIC ACHIEVEMENTS SECTION -->
+        <div id="tab-achievements" class="section-panel">
+            <div class="admin-card">
+                <div class="card-head">
+                    <span><i class="fa-solid fa-trophy"></i> Academic Achievements</span>
+                    <button class="btn-action" onclick="openAchievementModal()"><i class="fa-solid fa-plus"></i> Add Achievement</button>
+                </div>
+                <table class="item-table">
+                    <thead>
+                        <tr>
+                            <th>TITLE</th>
+                            <th>INSTITUTION</th>
+                            <th>DEPARTMENT / SCHOOL</th>
+                            <th>ADMISSION &amp; YEAR</th>
+                            <th>DATE</th>
+                            <th>ACTIONS</th>
+                        </tr>
+                    </thead>
+                    <tbody id="achievements_table_body"></tbody>
+                </table>
+            </div>
+        </div>
+
         <!-- CHANGE PASSWORD SECTION -->
         <div id="tab-settings" class="section-panel">
             <div class="admin-card" style="max-width: 500px;">
@@ -940,6 +968,7 @@ if (empty($_SESSION['admin_logged_in'])) {
                 roles: '<i class="fa-solid fa-shield-halved"></i> 7. ROLES & COMMITTEES MANAGER',
                 contact: '<i class="fa-solid fa-envelope"></i> 8. CONTACT & MESSAGES MANAGER',
                 memberships: '<i class="fa-solid fa-id-card"></i> 9. PROFESSIONAL MEMBERSHIPS MANAGER',
+                achievements: '<i class="fa-solid fa-trophy"></i> 10. ACADEMIC ACHIEVEMENTS MANAGER',
                 settings: '<i class="fa-solid fa-key"></i> SECURITY SETTINGS'
             };
             document.getElementById('currentTabTitle').innerHTML = titles[tabName] || 'SUPER ADMIN PANEL';
@@ -989,6 +1018,8 @@ if (empty($_SESSION['admin_logged_in'])) {
                 renderRolesTable();
             } else if (currentSection === 'memberships') {
                 renderMembershipsTable();
+            } else if (currentSection === 'achievements') {
+                renderAchievementsTable();
             } else if (currentSection === 'contact') {
                 document.getElementById('contact_email').value = portfolioData.contact?.email || '';
                 document.getElementById('contact_phone').value = portfolioData.contact?.phone || '';
@@ -1570,6 +1601,101 @@ if (empty($_SESSION['admin_logged_in'])) {
             if (confirm('Delete this membership entry?')) {
                 portfolioData.memberships.splice(index, 1);
                 saveSectionData('memberships', portfolioData.memberships);
+            }
+        }
+
+        /* 10. ACHIEVEMENTS TABLE & MODAL */
+        function renderAchievementsTable() {
+            const tbody = document.getElementById('achievements_table_body');
+            const items = portfolioData.achievements || [];
+            tbody.innerHTML = items.map((item, i) => `
+                <tr>
+                    <td><strong>${escapeHtml(item.title)}</strong>${item.badge ? ` <span class="badge-year">${escapeHtml(item.badge)}</span>` : ''}</td>
+                    <td>${escapeHtml(item.institution)}</td>
+                    <td>${escapeHtml(item.department || '')}${item.school ? ' · ' + escapeHtml(item.school) : ''}</td>
+                    <td>${escapeHtml(item.admission || '')} (${escapeHtml(item.academic_year || '')})</td>
+                    <td>${escapeHtml(item.admission_date || '')}</td>
+                    <td>
+                        <button class="btn-action" onclick="openAchievementModal(${i})"><i class="fa-solid fa-pen"></i></button>
+                        <button class="btn-action btn-danger" onclick="deleteAchievementItem(${i})"><i class="fa-solid fa-trash"></i></button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function openAchievementModal(index = null) {
+            const isEdit = index !== null;
+            const item = isEdit ? portfolioData.achievements[index] : { badge: 'New achievement', title: '', institution: '', department: '', school: '', admission: '', academic_year: '', admission_date: '' };
+
+            document.getElementById('modalTitle').textContent = isEdit ? 'Edit Academic Achievement' : 'Add Academic Achievement';
+            document.getElementById('modalFields').innerHTML = `
+                <input type="hidden" id="ach_index" value="${isEdit ? index : ''}">
+                <div class="form-group">
+                    <label>BADGE LABEL</label>
+                    <input type="text" id="m_ach_badge" value="${escapeHtml(item.badge || '')}" placeholder="e.g. New achievement">
+                </div>
+                <div class="form-group">
+                    <label>TITLE</label>
+                    <input type="text" id="m_ach_title" value="${escapeHtml(item.title)}" placeholder="e.g. Ph.D. Scholar" required>
+                </div>
+                <div class="form-group">
+                    <label>INSTITUTION / UNIVERSITY</label>
+                    <input type="text" id="m_ach_inst" value="${escapeHtml(item.institution)}" placeholder="e.g. GMRIT Deemed to be University, Rajam" required>
+                </div>
+                <div class="form-group">
+                    <label>DEPARTMENT</label>
+                    <input type="text" id="m_ach_dept" value="${escapeHtml(item.department || '')}" placeholder="e.g. Computer Science and Engineering">
+                </div>
+                <div class="form-group">
+                    <label>SCHOOL</label>
+                    <input type="text" id="m_ach_school" value="${escapeHtml(item.school || '')}" placeholder="e.g. Advanced Computing">
+                </div>
+                <div class="form-group">
+                    <label>ADMISSION TYPE</label>
+                    <input type="text" id="m_ach_adm" value="${escapeHtml(item.admission || '')}" placeholder="e.g. Part-Time Ph.D.">
+                </div>
+                <div class="form-group">
+                    <label>ACADEMIC YEAR</label>
+                    <input type="text" id="m_ach_ay" value="${escapeHtml(item.academic_year || '')}" placeholder="e.g. 2026–2027 (Phase II)">
+                </div>
+                <div class="form-group">
+                    <label>ADMISSION DATE</label>
+                    <input type="text" id="m_ach_date" value="${escapeHtml(item.admission_date || '')}" placeholder="e.g. 29 December 2026">
+                </div>
+            `;
+
+            document.getElementById('adminModalForm').onsubmit = function(e) {
+                e.preventDefault();
+                const idx = document.getElementById('ach_index').value;
+                const newItem = {
+                    id: isEdit ? item.id : 'ach_' + Date.now(),
+                    badge: document.getElementById('m_ach_badge').value,
+                    title: document.getElementById('m_ach_title').value,
+                    institution: document.getElementById('m_ach_inst').value,
+                    department: document.getElementById('m_ach_dept').value,
+                    school: document.getElementById('m_ach_school').value,
+                    admission: document.getElementById('m_ach_adm').value,
+                    academic_year: document.getElementById('m_ach_ay').value,
+                    admission_date: document.getElementById('m_ach_date').value
+                };
+
+                if (idx !== '') {
+                    portfolioData.achievements[idx] = newItem;
+                } else {
+                    if (!portfolioData.achievements) portfolioData.achievements = [];
+                    portfolioData.achievements.unshift(newItem);
+                }
+                closeAdminModal();
+                saveSectionData('achievements', portfolioData.achievements);
+            };
+
+            openAdminModal();
+        }
+
+        function deleteAchievementItem(index) {
+            if (confirm('Delete this achievement entry?')) {
+                portfolioData.achievements.splice(index, 1);
+                saveSectionData('achievements', portfolioData.achievements);
             }
         }
 

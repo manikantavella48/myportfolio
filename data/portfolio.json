@@ -595,6 +595,19 @@
             "fileType": "image"
         }
     ],
+    "achievements": [
+        {
+            "id": "ach_phd_gmrit_2026",
+            "badge": "New achievement",
+            "title": "Ph.D. Scholar",
+            "institution": "GMRIT Deemed to be University, Rajam",
+            "department": "Computer Science and Engineering",
+            "school": "Advanced Computing",
+            "admission": "Part-Time Ph.D.",
+            "academic_year": "2026–2027 (Phase II)",
+            "admission_date": "29 December 2026"
+        }
+    ],
     "roles": [
         {
             "id": "role_1",
